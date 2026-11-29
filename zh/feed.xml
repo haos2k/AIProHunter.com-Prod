@@ -8,6 +8,27 @@
     <atom:link href="https://aiprohunter.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>Paperclip 工作流實戰：把小店貼文拆給研究、寫作與校對 agent</title>
+      <link>https://aiprohunter.com/zh/blog/Paperclip/06-paperclip-content-workflow</link>
+      <description>實際用 Paperclip 跑五張工單，讓資料查核、貼文編輯與內容校對接力完成三則草稿；附真實任務、退稿與補件畫面。</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Paperclip/06-paperclip-content-workflow</guid>
+    </item>
+    <item>
+      <title>Orca 網站修改怎麼交付？把 Diff、測試、手機截圖整理成證據包</title>
+      <link>https://aiprohunter.com/zh/blog/Orca/10-test-review-ship</link>
+      <description>用青木咖啡示範網站建立交付清單：變更範圍、測試結果、手機預覽、人工核准與 PR 狀態都能追回。</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Orca/10-test-review-ship</guid>
+    </item>
+    <item>
+      <title>Memory Bank 實測：兩家咖啡店的資料會不會混在一起？</title>
+      <link>https://aiprohunter.com/zh/blog/Hindsight/03-memory-banks</link>
+      <description>在本機建立兩個虛構咖啡店 bank，以同一問題檢查跨客戶資料隔離，附實際介面截圖。</description>
+      <pubDate>Sun, 29 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Hindsight/03-memory-banks</guid>
+    </item>
+    <item>
       <title>browser-use 要碰登入頁面？先畫出這條權限界線</title>
       <link>https://aiprohunter.com/zh/blog/browser-use/03-logged-in-boundary</link>
       <description>用測試帳號情境說明連接瀏覽器、憑證與人工確認點。</description>
@@ -125,27 +146,6 @@
       <description>把手機導覽、首頁文案與表單提示拆成清楚的 Orca agent 任務，避免 AI 自行猜促銷資訊或越界修改。</description>
       <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Orca/05-task-brief-and-handoff</guid>
-    </item>
-    <item>
-      <title>Orca 第一次 Agent Session：把一個小修改交出去並驗收</title>
-      <link>https://aiprohunter.com/zh/blog/Orca/04-first-agent-session</link>
-      <description>從選工作區、寫第一段指令到檢查 diff 和測試，學會在 Orca 控制第一個 agent 任務的範圍。</description>
-      <pubDate>Mon, 23 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Orca/04-first-agent-session</guid>
-    </item>
-    <item>
-      <title>Orca Worktree 怎麼用？讓三項網站修改各有自己的分支與檔案</title>
-      <link>https://aiprohunter.com/zh/blog/Orca/03-worktrees-and-branches</link>
-      <description>以同一個起始 commit 建三個 Orca 工作區，實際驗證 Git 狀態隔離、合併順序與共用檔案的風險。</description>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Orca/03-worktrees-and-branches</guid>
-    </item>
-    <item>
-      <title>Orca 安裝到第一個 Repo：先讓示範網站在本機跑起來</title>
-      <link>https://aiprohunter.com/zh/blog/Orca/02-install-and-add-repo</link>
-      <description>從官方安裝頁、Git 倉庫、環境檢查到第一個可驗證的網站畫面，避免正式接案時才發現工作區缺檔。</description>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Orca/02-install-and-add-repo</guid>
     </item>
   </channel>
 </rss>
