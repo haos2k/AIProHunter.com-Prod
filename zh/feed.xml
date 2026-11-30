@@ -8,6 +8,20 @@
     <atom:link href="https://aiprohunter.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>Paperclip 預算怎麼設？看懂 AI 任務的花費與零元陷阱</title>
+      <link>https://aiprohunter.com/zh/blog/Paperclip/03-paperclip-budget-approval</link>
+      <description>用本機小店貼文案例查看 Paperclip 的公司與 agent 預算、已記錄用量和訂閱費差異；附實際 Costs、Budgets 畫面與對帳方法。</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Paperclip/03-paperclip-budget-approval</guid>
+    </item>
+    <item>
+      <title>Orca 完整實戰案例：咖啡店網站三項修改，從委託拆解到交付</title>
+      <link>https://aiprohunter.com/zh/blog/Orca/11-coffee-shop-website-case</link>
+      <description>公開咖啡店示範站的起始錯誤、三個 Orca worktree、實際修改、四項測試與交付範本。</description>
+      <pubDate>Mon, 30 Nov 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Orca/11-coffee-shop-website-case</guid>
+    </item>
+    <item>
       <title>Paperclip 工作流實戰：把小店貼文拆給研究、寫作與校對 agent</title>
       <link>https://aiprohunter.com/zh/blog/Paperclip/06-paperclip-content-workflow</link>
       <description>實際用 Paperclip 跑五張工單，讓資料查核、貼文編輯與內容校對接力完成三則草稿；附真實任務、退稿與補件畫面。</description>
@@ -132,20 +146,6 @@
       <description>用開源文件站的盤點任務說明 Map 找網址、Crawl 取內容；附上免金鑰 Map 401 的實測限制與有額度時的重做步驟。</description>
       <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Firecrawl/02-crawl-vs-map</guid>
-    </item>
-    <item>
-      <title>Firecrawl Scrape 實戰：把 SQLite 更新頁整理成可查核的 Markdown</title>
-      <link>https://aiprohunter.com/zh/blog/Firecrawl/01-scrape-clean-content</link>
-      <description>用 SQLite 官方版本頁實測 Firecrawl Scrape，取得 Markdown、核對日期與版本，並指出擷取後仍需清理的區塊。</description>
-      <pubDate>Wed, 25 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Firecrawl/01-scrape-clean-content</guid>
-    </item>
-    <item>
-      <title>Orca 任務怎麼交給 Agent？三張可驗收的網站修改任務卡</title>
-      <link>https://aiprohunter.com/zh/blog/Orca/05-task-brief-and-handoff</link>
-      <description>把手機導覽、首頁文案與表單提示拆成清楚的 Orca agent 任務，避免 AI 自行猜促銷資訊或越界修改。</description>
-      <pubDate>Tue, 24 Nov 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Orca/05-task-brief-and-handoff</guid>
     </item>
   </channel>
 </rss>
