@@ -1,88 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
-<loc>https://aiprohunter.com/zh/blog/OpenDesign/03-six-core-ideas</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/OpenDesign/03-six-core-ideas" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/OpenDesign/03-six-core-ideas" />
+<loc>https://aiprohunter.com/zh/blog/CCManager/04-ccmanager-git-worktree</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/04-ccmanager-git-worktree" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/04-ccmanager-git-worktree" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/04-ccmanager-git-worktree" />
 <lastmod>2026-05-31T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/zh/blog/CCManager/07-ccmanager-config</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/07-ccmanager-config" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/07-ccmanager-config" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/07-ccmanager-config" />
-<lastmod>2026-05-28T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/zh/blog/OpenDesign/02-install-and-quickstart</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/OpenDesign/02-install-and-quickstart" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/OpenDesign/02-install-and-quickstart" />
-<lastmod>2026-05-28T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/zh/blog/ClaudeSquad/09-real-world-workflows</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/09-real-world-workflows" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/09-real-world-workflows" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/09-real-world-workflows" />
-<lastmod>2026-05-26T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/zh/blog/CCManager/06-ccmanager-multi-ai</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/06-ccmanager-multi-ai" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/06-ccmanager-multi-ai" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/06-ccmanager-multi-ai" />
-<lastmod>2026-05-25T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/zh/blog/OpenDesign/01-what-is-open-design</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/OpenDesign/01-what-is-open-design" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/OpenDesign/01-what-is-open-design" />
-<lastmod>2026-05-25T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/zh/blog/ClaudeSquad/08-review-commit-push</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/08-review-commit-push" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/08-review-commit-push" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/08-review-commit-push" />
-<lastmod>2026-05-23T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/zh/blog/OpenDesign/00-open-design-beginner-course</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/OpenDesign/00-open-design-beginner-course" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/OpenDesign/00-open-design-beginner-course" />
-<lastmod>2026-05-22T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/zh/blog/CCManager/05-ccmanager-worktree-management</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/05-ccmanager-worktree-management" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/05-ccmanager-worktree-management" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/05-ccmanager-worktree-management" />
-<lastmod>2026-05-21T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/zh/blog/ClaudeSquad/07-configuration-profiles</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/07-configuration-profiles" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/07-configuration-profiles" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/07-configuration-profiles" />
-<lastmod>2026-05-21T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -91,34 +14,7 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/06-multi-agent-workflow" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/06-multi-agent-workflow" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/06-multi-agent-workflow" />
-<lastmod>2026-05-19T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/zh/blog/CCManager/04-ccmanager-git-worktree</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/04-ccmanager-git-worktree" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/04-ccmanager-git-worktree" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/04-ccmanager-git-worktree" />
-<lastmod>2026-05-18T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/zh/blog/ClaudeSquad/05-auto-accept-mode</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/05-auto-accept-mode" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/05-auto-accept-mode" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/05-auto-accept-mode" />
-<lastmod>2026-05-16T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/zh/blog/CCManager/03-ccmanager-ui-shortcuts</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/03-ccmanager-ui-shortcuts" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/03-ccmanager-ui-shortcuts" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/03-ccmanager-ui-shortcuts" />
-<lastmod>2026-05-14T00:00:00.000Z</lastmod>
+<lastmod>2026-05-31T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -127,7 +23,25 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/04-git-worktree-isolation" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/04-git-worktree-isolation" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/04-git-worktree-isolation" />
-<lastmod>2026-05-14T00:00:00.000Z</lastmod>
+<lastmod>2026-05-30T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/ClaudeSquad/05-auto-accept-mode</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/05-auto-accept-mode" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/05-auto-accept-mode" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/05-auto-accept-mode" />
+<lastmod>2026-05-30T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/CCManager/03-ccmanager-ui-shortcuts</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/03-ccmanager-ui-shortcuts" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/03-ccmanager-ui-shortcuts" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/03-ccmanager-ui-shortcuts" />
+<lastmod>2026-05-29T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -136,7 +50,7 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/03-basic-tui-usage" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/03-basic-tui-usage" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/03-basic-tui-usage" />
-<lastmod>2026-05-12T00:00:00.000Z</lastmod>
+<lastmod>2026-05-29T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -145,7 +59,7 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/02-ccmanager-installation" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/02-ccmanager-installation" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/02-ccmanager-installation" />
-<lastmod>2026-05-11T00:00:00.000Z</lastmod>
+<lastmod>2026-05-28T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -154,7 +68,7 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/02-installation-setup" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/02-installation-setup" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/02-installation-setup" />
-<lastmod>2026-05-10T00:00:00.000Z</lastmod>
+<lastmod>2026-05-28T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -163,7 +77,7 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/01-ccmanager-what-is-it" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/01-ccmanager-what-is-it" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/01-ccmanager-what-is-it" />
-<lastmod>2026-05-08T00:00:00.000Z</lastmod>
+<lastmod>2026-05-27T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -172,7 +86,7 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/01-what-is-claude-squad" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/01-what-is-claude-squad" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/01-what-is-claude-squad" />
-<lastmod>2026-05-08T00:00:00.000Z</lastmod>
+<lastmod>2026-05-27T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -181,7 +95,7 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/00-ccmanager-beginner-course" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/00-ccmanager-beginner-course" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/00-ccmanager-beginner-course" />
-<lastmod>2026-05-06T00:00:00.000Z</lastmod>
+<lastmod>2026-05-26T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -190,43 +104,391 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/00-claude-squad-beginner-course" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/00-claude-squad-beginner-course" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/00-claude-squad-beginner-course" />
-<lastmod>2026-05-06T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/en/blog/CCManager/07-ccmanager-config</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/07-ccmanager-config" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/07-ccmanager-config" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/07-ccmanager-config" />
-<lastmod>2026-05-28T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/en/blog/ClaudeSquad/09-real-world-workflows</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/09-real-world-workflows" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/09-real-world-workflows" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/09-real-world-workflows" />
 <lastmod>2026-05-26T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://aiprohunter.com/en/blog/CCManager/06-ccmanager-multi-ai</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/06-ccmanager-multi-ai" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/06-ccmanager-multi-ai" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/06-ccmanager-multi-ai" />
+<loc>https://aiprohunter.com/zh/blog/DeepAgent/07-long-term-memory</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/07-long-term-memory" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/07-long-term-memory" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/07-long-term-memory" />
 <lastmod>2026-05-25T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://aiprohunter.com/en/blog/ClaudeSquad/08-review-commit-push</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/08-review-commit-push" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/08-review-commit-push" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/08-review-commit-push" />
+<loc>https://aiprohunter.com/zh/blog/DeepAgent/08-skills-customization</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/08-skills-customization" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/08-skills-customization" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/08-skills-customization" />
+<lastmod>2026-05-25T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/DeepAgent/09-deepagents-cli</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/09-deepagents-cli" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/09-deepagents-cli" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/09-deepagents-cli" />
+<lastmod>2026-05-25T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/DeepAgent/03-task-planning-write-todos</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/03-task-planning-write-todos" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/03-task-planning-write-todos" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/03-task-planning-write-todos" />
+<lastmod>2026-05-24T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/DeepAgent/04-filesystem-context-management</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/04-filesystem-context-management" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/04-filesystem-context-management" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/04-filesystem-context-management" />
+<lastmod>2026-05-24T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/DeepAgent/05-pluggable-backends</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/05-pluggable-backends" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/05-pluggable-backends" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/05-pluggable-backends" />
+<lastmod>2026-05-24T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/DeepAgent/06-subagents-task-tool</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/06-subagents-task-tool" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/06-subagents-task-tool" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/06-subagents-task-tool" />
+<lastmod>2026-05-24T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/DeepAgent/00-deepagents-beginner-course</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/00-deepagents-beginner-course" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/00-deepagents-beginner-course" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/00-deepagents-beginner-course" />
 <lastmod>2026-05-23T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/DeepAgent/01-what-is-deepagents</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/01-what-is-deepagents" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/01-what-is-deepagents" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/01-what-is-deepagents" />
+<lastmod>2026-05-23T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/DeepAgent/02-quickstart</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/02-quickstart" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/02-quickstart" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/02-quickstart" />
+<lastmod>2026-05-23T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/DeepTutor/04-deeptutor-tutorbot</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/04-deeptutor-tutorbot" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/04-deeptutor-tutorbot" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/04-deeptutor-tutorbot" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/04-deeptutor-tutorbot" />
+<lastmod>2026-05-20T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/DeepTutor/05-deeptutor-knowledge-base</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/05-deeptutor-knowledge-base" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/05-deeptutor-knowledge-base" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/05-deeptutor-knowledge-base" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/05-deeptutor-knowledge-base" />
+<lastmod>2026-05-20T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/DeepTutor/06-deeptutor-real-world-use</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/06-deeptutor-real-world-use" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/06-deeptutor-real-world-use" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/06-deeptutor-real-world-use" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/06-deeptutor-real-world-use" />
+<lastmod>2026-05-20T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/DeepTutor/00-deeptutor-beginner-course</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/00-deeptutor-beginner-course" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/00-deeptutor-beginner-course" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/00-deeptutor-beginner-course" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/00-deeptutor-beginner-course" />
+<lastmod>2026-05-19T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/DeepTutor/01-what-is-deeptutor</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/01-what-is-deeptutor" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/01-what-is-deeptutor" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/01-what-is-deeptutor" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/01-what-is-deeptutor" />
+<lastmod>2026-05-19T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/DeepTutor/02-deeptutor-installation-setup</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/02-deeptutor-installation-setup" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/02-deeptutor-installation-setup" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/02-deeptutor-installation-setup" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/02-deeptutor-installation-setup" />
+<lastmod>2026-05-19T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/DeepTutor/03-deeptutor-five-modes</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/03-deeptutor-five-modes" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/03-deeptutor-five-modes" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/03-deeptutor-five-modes" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/03-deeptutor-five-modes" />
+<lastmod>2026-05-19T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/comparison/superpowers-vs-gstack-vs-gsd</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/comparison/superpowers-vs-gstack-vs-gsd" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/comparison/superpowers-vs-gstack-vs-gsd" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/comparison/superpowers-vs-gstack-vs-gsd" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/comparison/superpowers-vs-gstack-vs-gsd" />
+<lastmod>2026-05-15T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/HermesAgent/05-hermes-agent-real-world-workflow</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HermesAgent/05-hermes-agent-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HermesAgent/05-hermes-agent-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/HermesAgent/05-hermes-agent-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/HermesAgent/05-hermes-agent-real-world-workflow" />
+<lastmod>2026-05-15T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/HermesAgent/01-hermes-agent-what-and-why</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HermesAgent/01-hermes-agent-what-and-why" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HermesAgent/01-hermes-agent-what-and-why" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/HermesAgent/01-hermes-agent-what-and-why" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/HermesAgent/01-hermes-agent-what-and-why" />
+<lastmod>2026-05-14T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/HermesAgent/02-hermes-agent-skills-system</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HermesAgent/02-hermes-agent-skills-system" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HermesAgent/02-hermes-agent-skills-system" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/HermesAgent/02-hermes-agent-skills-system" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/HermesAgent/02-hermes-agent-skills-system" />
+<lastmod>2026-05-14T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/HermesAgent/03-hermes-agent-memory-system</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HermesAgent/03-hermes-agent-memory-system" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HermesAgent/03-hermes-agent-memory-system" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/HermesAgent/03-hermes-agent-memory-system" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/HermesAgent/03-hermes-agent-memory-system" />
+<lastmod>2026-05-14T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/HermesAgent/04-hermes-agent-automation</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HermesAgent/04-hermes-agent-automation" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HermesAgent/04-hermes-agent-automation" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/HermesAgent/04-hermes-agent-automation" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/HermesAgent/04-hermes-agent-automation" />
+<lastmod>2026-05-14T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/Gstack/04-gstack-code-review-and-ship</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/04-gstack-code-review-and-ship" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/04-gstack-code-review-and-ship" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/04-gstack-code-review-and-ship" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/04-gstack-code-review-and-ship" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/04-gstack-code-review-and-ship" />
+<lastmod>2026-05-13T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/Gstack/05-gstack-qa-and-browse</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/05-gstack-qa-and-browse" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/05-gstack-qa-and-browse" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/05-gstack-qa-and-browse" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/05-gstack-qa-and-browse" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/05-gstack-qa-and-browse" />
+<lastmod>2026-05-13T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/Gstack/06-gstack-real-world-workflow</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/06-gstack-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/06-gstack-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/06-gstack-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/06-gstack-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/06-gstack-real-world-workflow" />
+<lastmod>2026-05-13T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/HermesAgent/00-hermes-agent-beginner-course</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HermesAgent/00-hermes-agent-beginner-course" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HermesAgent/00-hermes-agent-beginner-course" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/HermesAgent/00-hermes-agent-beginner-course" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/HermesAgent/00-hermes-agent-beginner-course" />
+<lastmod>2026-05-13T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/Gstack/00-gstack-beginner-course</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/00-gstack-beginner-course" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/00-gstack-beginner-course" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/00-gstack-beginner-course" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/00-gstack-beginner-course" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/00-gstack-beginner-course" />
+<lastmod>2026-05-12T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/Gstack/01-what-is-gstack</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/01-what-is-gstack" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/01-what-is-gstack" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/01-what-is-gstack" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/01-what-is-gstack" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/01-what-is-gstack" />
+<lastmod>2026-05-12T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/Gstack/02-gstack-installation-quickstart</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/02-gstack-installation-quickstart" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/02-gstack-installation-quickstart" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/02-gstack-installation-quickstart" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/02-gstack-installation-quickstart" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/02-gstack-installation-quickstart" />
+<lastmod>2026-05-12T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/Gstack/03-gstack-plan-review</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/03-gstack-plan-review" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/03-gstack-plan-review" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/03-gstack-plan-review" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/03-gstack-plan-review" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/03-gstack-plan-review" />
+<lastmod>2026-05-12T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/GSD/06-real-world-gsd</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/GSD/06-real-world-gsd" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/GSD/06-real-world-gsd" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/GSD/06-real-world-gsd" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/GSD/06-real-world-gsd" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/GSD/06-real-world-gsd" />
+<lastmod>2026-05-03T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/GSD/02-gsd-mindset</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/GSD/02-gsd-mindset" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/GSD/02-gsd-mindset" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/GSD/02-gsd-mindset" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/GSD/02-gsd-mindset" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/GSD/02-gsd-mindset" />
+<lastmod>2026-05-02T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/GSD/03-ai-task-breakdown</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/GSD/03-ai-task-breakdown" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/GSD/03-ai-task-breakdown" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/GSD/03-ai-task-breakdown" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/GSD/03-ai-task-breakdown" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/GSD/03-ai-task-breakdown" />
+<lastmod>2026-05-02T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/GSD/04-execution-loop</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/GSD/04-execution-loop" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/GSD/04-execution-loop" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/GSD/04-execution-loop" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/GSD/04-execution-loop" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/GSD/04-execution-loop" />
+<lastmod>2026-05-02T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/GSD/05-common-traps</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/GSD/05-common-traps" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/GSD/05-common-traps" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/GSD/05-common-traps" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/GSD/05-common-traps" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/GSD/05-common-traps" />
+<lastmod>2026-05-02T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/GSD/00-gsd-beginner-course</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/GSD/00-gsd-beginner-course" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/GSD/00-gsd-beginner-course" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/GSD/00-gsd-beginner-course" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/GSD/00-gsd-beginner-course" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/GSD/00-gsd-beginner-course" />
+<lastmod>2026-05-01T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/GSD/01-what-is-gsd</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/GSD/01-what-is-gsd" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/GSD/01-what-is-gsd" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/GSD/01-what-is-gsd" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/GSD/01-what-is-gsd" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/GSD/01-what-is-gsd" />
+<lastmod>2026-05-01T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -235,16 +497,7 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/05-ccmanager-worktree-management" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/05-ccmanager-worktree-management" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/05-ccmanager-worktree-management" />
-<lastmod>2026-05-21T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/en/blog/ClaudeSquad/07-configuration-profiles</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/07-configuration-profiles" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/07-configuration-profiles" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/07-configuration-profiles" />
-<lastmod>2026-05-21T00:00:00.000Z</lastmod>
+<lastmod>2026-05-31T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -253,7 +506,7 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/06-multi-agent-workflow" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/06-multi-agent-workflow" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/06-multi-agent-workflow" />
-<lastmod>2026-05-19T00:00:00.000Z</lastmod>
+<lastmod>2026-05-31T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -262,7 +515,7 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/04-ccmanager-git-worktree" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/04-ccmanager-git-worktree" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/04-ccmanager-git-worktree" />
-<lastmod>2026-05-18T00:00:00.000Z</lastmod>
+<lastmod>2026-05-30T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -271,7 +524,7 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/05-auto-accept-mode" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/05-auto-accept-mode" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/05-auto-accept-mode" />
-<lastmod>2026-05-16T00:00:00.000Z</lastmod>
+<lastmod>2026-05-30T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -280,7 +533,7 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/03-ccmanager-ui-shortcuts" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/03-ccmanager-ui-shortcuts" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/03-ccmanager-ui-shortcuts" />
-<lastmod>2026-05-14T00:00:00.000Z</lastmod>
+<lastmod>2026-05-29T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -289,16 +542,7 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/04-git-worktree-isolation" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/04-git-worktree-isolation" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/04-git-worktree-isolation" />
-<lastmod>2026-05-14T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/en/blog/ClaudeSquad/03-basic-tui-usage</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/03-basic-tui-usage" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/03-basic-tui-usage" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/03-basic-tui-usage" />
-<lastmod>2026-05-12T00:00:00.000Z</lastmod>
+<lastmod>2026-05-29T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -307,25 +551,16 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/02-ccmanager-installation" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/02-ccmanager-installation" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/02-ccmanager-installation" />
-<lastmod>2026-05-11T00:00:00.000Z</lastmod>
+<lastmod>2026-05-28T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://aiprohunter.com/en/blog/ClaudeSquad/02-installation-setup</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/02-installation-setup" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/02-installation-setup" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/02-installation-setup" />
-<lastmod>2026-05-10T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/en/blog/CCManager/01-ccmanager-what-is-it</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/01-ccmanager-what-is-it" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/01-ccmanager-what-is-it" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/01-ccmanager-what-is-it" />
-<lastmod>2026-05-08T00:00:00.000Z</lastmod>
+<loc>https://aiprohunter.com/en/blog/ClaudeSquad/03-basic-tui-usage</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/03-basic-tui-usage" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/03-basic-tui-usage" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/03-basic-tui-usage" />
+<lastmod>2026-05-28T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -334,16 +569,25 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/01-what-is-claude-squad" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/01-what-is-claude-squad" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/01-what-is-claude-squad" />
-<lastmod>2026-05-08T00:00:00.000Z</lastmod>
+<lastmod>2026-05-27T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://aiprohunter.com/en/blog/CCManager/00-ccmanager-beginner-course</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/00-ccmanager-beginner-course" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/00-ccmanager-beginner-course" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/00-ccmanager-beginner-course" />
-<lastmod>2026-05-06T00:00:00.000Z</lastmod>
+<loc>https://aiprohunter.com/en/blog/ClaudeSquad/02-installation-setup</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/02-installation-setup" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/02-installation-setup" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/02-installation-setup" />
+<lastmod>2026-05-27T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/CCManager/01-ccmanager-what-is-it</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/01-ccmanager-what-is-it" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/01-ccmanager-what-is-it" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/01-ccmanager-what-is-it" />
+<lastmod>2026-05-26T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -352,7 +596,639 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/00-claude-squad-beginner-course" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/00-claude-squad-beginner-course" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/00-claude-squad-beginner-course" />
+<lastmod>2026-05-26T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/CCManager/00-ccmanager-beginner-course</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/00-ccmanager-beginner-course" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/00-ccmanager-beginner-course" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/00-ccmanager-beginner-course" />
+<lastmod>2026-05-25T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/DeepAgent/09-deepagents-cli</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/09-deepagents-cli" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/09-deepagents-cli" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/09-deepagents-cli" />
+<lastmod>2026-05-23T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/DeepAgent/05-pluggable-backends</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/05-pluggable-backends" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/05-pluggable-backends" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/05-pluggable-backends" />
+<lastmod>2026-05-22T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/DeepAgent/06-subagents-task-tool</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/06-subagents-task-tool" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/06-subagents-task-tool" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/06-subagents-task-tool" />
+<lastmod>2026-05-22T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/DeepAgent/07-long-term-memory</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/07-long-term-memory" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/07-long-term-memory" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/07-long-term-memory" />
+<lastmod>2026-05-22T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/DeepAgent/08-skills-customization</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/08-skills-customization" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/08-skills-customization" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/08-skills-customization" />
+<lastmod>2026-05-22T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/DeepAgent/01-what-is-deepagents</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/01-what-is-deepagents" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/01-what-is-deepagents" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/01-what-is-deepagents" />
+<lastmod>2026-05-21T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/DeepAgent/02-quickstart</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/02-quickstart" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/02-quickstart" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/02-quickstart" />
+<lastmod>2026-05-21T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/DeepAgent/03-task-planning-write-todos</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/03-task-planning-write-todos" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/03-task-planning-write-todos" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/03-task-planning-write-todos" />
+<lastmod>2026-05-21T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/DeepAgent/04-filesystem-context-management</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/04-filesystem-context-management" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/04-filesystem-context-management" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/04-filesystem-context-management" />
+<lastmod>2026-05-21T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/DeepAgent/00-deepagents-beginner-course</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepAgent/00-deepagents-beginner-course" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepAgent/00-deepagents-beginner-course" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepAgent/00-deepagents-beginner-course" />
+<lastmod>2026-05-20T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/DeepTutor/06-deeptutor-real-world-use</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/06-deeptutor-real-world-use" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/06-deeptutor-real-world-use" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/06-deeptutor-real-world-use" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/06-deeptutor-real-world-use" />
+<lastmod>2026-05-17T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/DeepTutor/02-deeptutor-installation-setup</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/02-deeptutor-installation-setup" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/02-deeptutor-installation-setup" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/02-deeptutor-installation-setup" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/02-deeptutor-installation-setup" />
+<lastmod>2026-05-16T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/DeepTutor/03-deeptutor-five-modes</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/03-deeptutor-five-modes" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/03-deeptutor-five-modes" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/03-deeptutor-five-modes" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/03-deeptutor-five-modes" />
+<lastmod>2026-05-16T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/DeepTutor/04-deeptutor-tutorbot</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/04-deeptutor-tutorbot" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/04-deeptutor-tutorbot" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/04-deeptutor-tutorbot" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/04-deeptutor-tutorbot" />
+<lastmod>2026-05-16T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/DeepTutor/05-deeptutor-knowledge-base</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/05-deeptutor-knowledge-base" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/05-deeptutor-knowledge-base" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/05-deeptutor-knowledge-base" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/05-deeptutor-knowledge-base" />
+<lastmod>2026-05-16T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/DeepTutor/00-deeptutor-beginner-course</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/00-deeptutor-beginner-course" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/00-deeptutor-beginner-course" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/00-deeptutor-beginner-course" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/00-deeptutor-beginner-course" />
+<lastmod>2026-05-15T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/DeepTutor/01-what-is-deeptutor</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/01-what-is-deeptutor" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/01-what-is-deeptutor" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/01-what-is-deeptutor" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/01-what-is-deeptutor" />
+<lastmod>2026-05-15T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/comparison/superpowers-vs-gstack-vs-gsd</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/comparison/superpowers-vs-gstack-vs-gsd" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/comparison/superpowers-vs-gstack-vs-gsd" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/comparison/superpowers-vs-gstack-vs-gsd" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/comparison/superpowers-vs-gstack-vs-gsd" />
 <lastmod>2026-05-06T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/HermesAgent/04-hermes-agent-automation</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HermesAgent/04-hermes-agent-automation" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/HermesAgent/04-hermes-agent-automation" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HermesAgent/04-hermes-agent-automation" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/HermesAgent/04-hermes-agent-automation" />
+<lastmod>2026-05-06T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/HermesAgent/05-hermes-agent-real-world-workflow</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HermesAgent/05-hermes-agent-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/HermesAgent/05-hermes-agent-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HermesAgent/05-hermes-agent-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/HermesAgent/05-hermes-agent-real-world-workflow" />
+<lastmod>2026-05-06T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/HermesAgent/00-hermes-agent-beginner-course</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HermesAgent/00-hermes-agent-beginner-course" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/HermesAgent/00-hermes-agent-beginner-course" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HermesAgent/00-hermes-agent-beginner-course" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/HermesAgent/00-hermes-agent-beginner-course" />
+<lastmod>2026-05-05T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/HermesAgent/01-hermes-agent-what-and-why</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HermesAgent/01-hermes-agent-what-and-why" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/HermesAgent/01-hermes-agent-what-and-why" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HermesAgent/01-hermes-agent-what-and-why" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/HermesAgent/01-hermes-agent-what-and-why" />
+<lastmod>2026-05-05T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/HermesAgent/02-hermes-agent-skills-system</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HermesAgent/02-hermes-agent-skills-system" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/HermesAgent/02-hermes-agent-skills-system" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HermesAgent/02-hermes-agent-skills-system" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/HermesAgent/02-hermes-agent-skills-system" />
+<lastmod>2026-05-05T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/HermesAgent/03-hermes-agent-memory-system</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HermesAgent/03-hermes-agent-memory-system" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/HermesAgent/03-hermes-agent-memory-system" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HermesAgent/03-hermes-agent-memory-system" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/HermesAgent/03-hermes-agent-memory-system" />
+<lastmod>2026-05-05T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/Gstack/03-gstack-plan-review</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/03-gstack-plan-review" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/03-gstack-plan-review" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/03-gstack-plan-review" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/03-gstack-plan-review" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/03-gstack-plan-review" />
+<lastmod>2026-05-04T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/Gstack/04-gstack-code-review-and-ship</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/04-gstack-code-review-and-ship" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/04-gstack-code-review-and-ship" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/04-gstack-code-review-and-ship" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/04-gstack-code-review-and-ship" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/04-gstack-code-review-and-ship" />
+<lastmod>2026-05-04T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/Gstack/05-gstack-qa-and-browse</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/05-gstack-qa-and-browse" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/05-gstack-qa-and-browse" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/05-gstack-qa-and-browse" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/05-gstack-qa-and-browse" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/05-gstack-qa-and-browse" />
+<lastmod>2026-05-04T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/Gstack/06-gstack-real-world-workflow</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/06-gstack-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/06-gstack-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/06-gstack-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/06-gstack-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/06-gstack-real-world-workflow" />
+<lastmod>2026-05-04T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/Gstack/00-gstack-beginner-course</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/00-gstack-beginner-course" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/00-gstack-beginner-course" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/00-gstack-beginner-course" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/00-gstack-beginner-course" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/00-gstack-beginner-course" />
+<lastmod>2026-05-03T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/Gstack/01-what-is-gstack</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/01-what-is-gstack" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/01-what-is-gstack" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/01-what-is-gstack" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/01-what-is-gstack" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/01-what-is-gstack" />
+<lastmod>2026-05-03T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/Gstack/02-gstack-installation-quickstart</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/02-gstack-installation-quickstart" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/02-gstack-installation-quickstart" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/02-gstack-installation-quickstart" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/02-gstack-installation-quickstart" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/02-gstack-installation-quickstart" />
+<lastmod>2026-05-03T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/DeepTutor/03-deeptutor-five-modes</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/03-deeptutor-five-modes" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/03-deeptutor-five-modes" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/03-deeptutor-five-modes" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/03-deeptutor-five-modes" />
+<lastmod>2026-05-18T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/DeepTutor/04-deeptutor-tutorbot</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/04-deeptutor-tutorbot" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/04-deeptutor-tutorbot" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/04-deeptutor-tutorbot" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/04-deeptutor-tutorbot" />
+<lastmod>2026-05-18T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/DeepTutor/05-deeptutor-knowledge-base</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/05-deeptutor-knowledge-base" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/05-deeptutor-knowledge-base" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/05-deeptutor-knowledge-base" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/05-deeptutor-knowledge-base" />
+<lastmod>2026-05-18T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/DeepTutor/06-deeptutor-real-world-use</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/06-deeptutor-real-world-use" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/06-deeptutor-real-world-use" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/06-deeptutor-real-world-use" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/06-deeptutor-real-world-use" />
+<lastmod>2026-05-18T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/DeepTutor/00-deeptutor-beginner-course</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/00-deeptutor-beginner-course" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/00-deeptutor-beginner-course" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/00-deeptutor-beginner-course" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/00-deeptutor-beginner-course" />
+<lastmod>2026-05-17T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/DeepTutor/01-what-is-deeptutor</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/01-what-is-deeptutor" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/01-what-is-deeptutor" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/01-what-is-deeptutor" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/01-what-is-deeptutor" />
+<lastmod>2026-05-17T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/DeepTutor/02-deeptutor-installation-setup</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeepTutor/02-deeptutor-installation-setup" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/DeepTutor/02-deeptutor-installation-setup" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeepTutor/02-deeptutor-installation-setup" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/DeepTutor/02-deeptutor-installation-setup" />
+<lastmod>2026-05-17T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/comparison/superpowers-vs-gstack-vs-gsd</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/comparison/superpowers-vs-gstack-vs-gsd" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/comparison/superpowers-vs-gstack-vs-gsd" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/comparison/superpowers-vs-gstack-vs-gsd" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/comparison/superpowers-vs-gstack-vs-gsd" />
+<lastmod>2026-05-10T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/HermesAgent/02-hermes-agent-skills-system</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HermesAgent/02-hermes-agent-skills-system" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/HermesAgent/02-hermes-agent-skills-system" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HermesAgent/02-hermes-agent-skills-system" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/HermesAgent/02-hermes-agent-skills-system" />
+<lastmod>2026-05-09T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/HermesAgent/03-hermes-agent-memory-system</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HermesAgent/03-hermes-agent-memory-system" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/HermesAgent/03-hermes-agent-memory-system" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HermesAgent/03-hermes-agent-memory-system" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/HermesAgent/03-hermes-agent-memory-system" />
+<lastmod>2026-05-09T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/HermesAgent/04-hermes-agent-automation</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HermesAgent/04-hermes-agent-automation" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/HermesAgent/04-hermes-agent-automation" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HermesAgent/04-hermes-agent-automation" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/HermesAgent/04-hermes-agent-automation" />
+<lastmod>2026-05-09T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/HermesAgent/05-hermes-agent-real-world-workflow</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HermesAgent/05-hermes-agent-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/HermesAgent/05-hermes-agent-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HermesAgent/05-hermes-agent-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/HermesAgent/05-hermes-agent-real-world-workflow" />
+<lastmod>2026-05-09T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/Gstack/05-gstack-qa-and-browse</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/05-gstack-qa-and-browse" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/05-gstack-qa-and-browse" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/05-gstack-qa-and-browse" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/05-gstack-qa-and-browse" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/05-gstack-qa-and-browse" />
+<lastmod>2026-05-08T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/Gstack/06-gstack-real-world-workflow</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/06-gstack-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/06-gstack-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/06-gstack-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/06-gstack-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/06-gstack-real-world-workflow" />
+<lastmod>2026-05-08T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/HermesAgent/00-hermes-agent-beginner-course</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HermesAgent/00-hermes-agent-beginner-course" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/HermesAgent/00-hermes-agent-beginner-course" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HermesAgent/00-hermes-agent-beginner-course" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/HermesAgent/00-hermes-agent-beginner-course" />
+<lastmod>2026-05-08T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/HermesAgent/01-hermes-agent-what-and-why</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HermesAgent/01-hermes-agent-what-and-why" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/HermesAgent/01-hermes-agent-what-and-why" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HermesAgent/01-hermes-agent-what-and-why" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/HermesAgent/01-hermes-agent-what-and-why" />
+<lastmod>2026-05-08T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/Gstack/01-what-is-gstack</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/01-what-is-gstack" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/01-what-is-gstack" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/01-what-is-gstack" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/01-what-is-gstack" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/01-what-is-gstack" />
+<lastmod>2026-05-07T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/Gstack/02-gstack-installation-quickstart</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/02-gstack-installation-quickstart" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/02-gstack-installation-quickstart" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/02-gstack-installation-quickstart" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/02-gstack-installation-quickstart" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/02-gstack-installation-quickstart" />
+<lastmod>2026-05-07T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/Gstack/03-gstack-plan-review</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/03-gstack-plan-review" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/03-gstack-plan-review" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/03-gstack-plan-review" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/03-gstack-plan-review" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/03-gstack-plan-review" />
+<lastmod>2026-05-07T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/Gstack/04-gstack-code-review-and-ship</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/04-gstack-code-review-and-ship" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/04-gstack-code-review-and-ship" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/04-gstack-code-review-and-ship" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/04-gstack-code-review-and-ship" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/04-gstack-code-review-and-ship" />
+<lastmod>2026-05-07T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/es/blog/Gstack/00-gstack-beginner-course</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/00-gstack-beginner-course" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/00-gstack-beginner-course" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/00-gstack-beginner-course" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/00-gstack-beginner-course" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/00-gstack-beginner-course" />
+<lastmod>2026-05-06T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/ja/blog/Gstack/03-gstack-plan-review</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/03-gstack-plan-review" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/03-gstack-plan-review" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/03-gstack-plan-review" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/03-gstack-plan-review" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/03-gstack-plan-review" />
+<lastmod>2026-05-11T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/ja/blog/Gstack/04-gstack-code-review-and-ship</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/04-gstack-code-review-and-ship" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/04-gstack-code-review-and-ship" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/04-gstack-code-review-and-ship" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/04-gstack-code-review-and-ship" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/04-gstack-code-review-and-ship" />
+<lastmod>2026-05-11T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/ja/blog/Gstack/05-gstack-qa-and-browse</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/05-gstack-qa-and-browse" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/05-gstack-qa-and-browse" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/05-gstack-qa-and-browse" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/05-gstack-qa-and-browse" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/05-gstack-qa-and-browse" />
+<lastmod>2026-05-11T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/ja/blog/Gstack/06-gstack-real-world-workflow</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/06-gstack-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/06-gstack-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/06-gstack-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/06-gstack-real-world-workflow" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/06-gstack-real-world-workflow" />
+<lastmod>2026-05-11T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/ja/blog/Gstack/00-gstack-beginner-course</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/00-gstack-beginner-course" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/00-gstack-beginner-course" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/00-gstack-beginner-course" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/00-gstack-beginner-course" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/00-gstack-beginner-course" />
+<lastmod>2026-05-10T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/ja/blog/Gstack/01-what-is-gstack</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/01-what-is-gstack" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/01-what-is-gstack" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/01-what-is-gstack" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/01-what-is-gstack" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/01-what-is-gstack" />
+<lastmod>2026-05-10T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/ja/blog/Gstack/02-gstack-installation-quickstart</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Gstack/02-gstack-installation-quickstart" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/Gstack/02-gstack-installation-quickstart" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Gstack/02-gstack-installation-quickstart" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/Gstack/02-gstack-installation-quickstart" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/Gstack/02-gstack-installation-quickstart" />
+<lastmod>2026-05-10T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/ja/blog/GSD/05-common-traps</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/GSD/05-common-traps" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/GSD/05-common-traps" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/GSD/05-common-traps" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/GSD/05-common-traps" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/GSD/05-common-traps" />
+<lastmod>2026-05-01T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/ja/blog/GSD/06-real-world-gsd</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/GSD/06-real-world-gsd" />
+<xhtml:link rel="alternate" hreflang="ja" href="https://aiprohunter.com/ja/blog/GSD/06-real-world-gsd" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/GSD/06-real-world-gsd" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/GSD/06-real-world-gsd" />
+<xhtml:link rel="alternate" hreflang="es" href="https://aiprohunter.com/es/blog/GSD/06-real-world-gsd" />
+<lastmod>2026-05-01T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>

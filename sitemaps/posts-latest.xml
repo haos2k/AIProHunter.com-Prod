@@ -57,6 +57,14 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://aiprohunter.com/zh/blog/Postiz/06-mcp-agent-drafts</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Postiz/06-mcp-agent-drafts" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Postiz/06-mcp-agent-drafts" />
+<lastmod>2026-12-11T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://aiprohunter.com/zh/blog/browser-use/08-local-or-cloud-browser</loc>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/browser-use/08-local-or-cloud-browser" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/browser-use/08-local-or-cloud-browser" />
@@ -97,6 +105,14 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://aiprohunter.com/zh/blog/Postiz/03-ai-draft-review</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Postiz/03-ai-draft-review" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Postiz/03-ai-draft-review" />
+<lastmod>2026-12-09T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://aiprohunter.com/zh/blog/VoiceStudio/01-local-narration</loc>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/VoiceStudio/01-local-narration" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/VoiceStudio/01-local-narration" />
@@ -129,6 +145,14 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run" />
+<lastmod>2026-12-07T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://aiprohunter.com/zh/blog/Cline/04-approval-auto-approve</loc>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Cline/04-approval-auto-approve" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Cline/04-approval-auto-approve" />
@@ -145,10 +169,10 @@
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run" />
-<lastmod>2026-12-06T00:00:00.000Z</lastmod>
+<loc>https://aiprohunter.com/zh/blog/Postiz/02-weekly-schedule</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Postiz/02-weekly-schedule" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Postiz/02-weekly-schedule" />
+<lastmod>2026-12-07T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -172,6 +196,14 @@
 <loc>https://aiprohunter.com/zh/blog/OpenMontage/03-prepublish-checks</loc>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/OpenMontage/03-prepublish-checks" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/OpenMontage/03-prepublish-checks" />
+<lastmod>2026-12-06T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/Postiz/05-composer-platform-versions</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Postiz/05-composer-platform-versions" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Postiz/05-composer-platform-versions" />
 <lastmod>2026-12-06T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>

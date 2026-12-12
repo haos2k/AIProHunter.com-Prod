@@ -43,6 +43,13 @@
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/browser-use/09-cost-and-repeat-runs</guid>
     </item>
     <item>
+      <title>Postiz MCP 怎麼讓 AI agent 建草稿，卻不讓它直接發文？</title>
+      <link>https://aiprohunter.com/zh/blog/Postiz/06-mcp-agent-drafts</link>
+      <description>從列出 integration、讀取平台 schema 到建立草稿，拆解 Postiz MCP 的工具邊界與人工確認點。</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Postiz/06-mcp-agent-drafts</guid>
+    </item>
+    <item>
       <title>AI 寫好就能發嗎？用 Hindsight 草稿做人工安全查核</title>
       <link>https://aiprohunter.com/zh/blog/Hindsight/09-hindsight-human-review</link>
       <description>以實際生成的錯誤貼文為例，逐句查核價格、供應日、營業時間和未批准促銷。</description>
@@ -99,6 +106,13 @@
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/VoiceStudio/01-local-narration</guid>
     </item>
     <item>
+      <title>Postiz 接 AI 產文後，哪一步一定要人來看？</title>
+      <link>https://aiprohunter.com/zh/blog/Postiz/03-ai-draft-review</link>
+      <description>用一份示意 AI 草稿建立來源、圖像、帳號與排程四道人工驗收，讓草稿能改、能退，不直接變成公開貼文。</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Postiz/03-ai-draft-review</guid>
+    </item>
+    <item>
       <title>把 Hindsight 接進每週內容工作：從記憶到三則貼文</title>
       <link>https://aiprohunter.com/zh/blog/Hindsight/08-hindsight-weekly-content-workflow</link>
       <description>將每週三則社群貼文的資料收集、記憶查詢、草稿產生和人工審核整理成可複用流程。</description>
@@ -120,32 +134,18 @@
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Cline/05-test-first-bug-fix</guid>
     </item>
     <item>
-      <title>Knowledge Banks 怎麼用？共享規則與客戶私有資料的界線</title>
-      <link>https://aiprohunter.com/zh/blog/Hindsight/07-hindsight-knowledge-banks</link>
-      <description>用兩家咖啡店示例說明 Hindsight Knowledge Bank 的共享知識設計及實測範圍。</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Hindsight/07-hindsight-knowledge-banks</guid>
-    </item>
-    <item>
-      <title>Cline 核准與 Auto Approve：哪一步該放行，哪一步先停下？</title>
-      <link>https://aiprohunter.com/zh/blog/Cline/04-approval-auto-approve</link>
-      <description>以記帳小工具誤讀測試憑證為例，分辨讀檔、編輯、執行命令與外部存取，建立自己的 Cline 權限決策表。</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Cline/04-approval-auto-approve</guid>
-    </item>
-    <item>
       <title>browser-use 跑失敗怎麼查？先定位卡住的那一步</title>
       <link>https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run</link>
       <description>把安裝、認證、開頁、找欄位與輸出錯誤拆開排查，避免盲目加長 prompt。</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run</guid>
     </item>
     <item>
-      <title>OpenMontage 幫你剪好後，還要查哪四件事？</title>
-      <link>https://aiprohunter.com/zh/blog/OpenMontage/03-prepublish-checks</link>
-      <description>用同一短片檢查素材權利、配音、字幕和事實。</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/OpenMontage/03-prepublish-checks</guid>
+      <title>用 Postiz 排一週貼文：草稿、時區與失敗狀態怎麼查</title>
+      <link>https://aiprohunter.com/zh/blog/Postiz/02-weekly-schedule</link>
+      <description>用三則示意貼文安排一週日曆，分清草稿、排程、立即發佈，以及時區、改期與平台錯誤的檢查方法。</description>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Postiz/02-weekly-schedule</guid>
     </item>
   </channel>
 </rss>

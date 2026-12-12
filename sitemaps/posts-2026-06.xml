@@ -1,6 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
+<loc>https://aiprohunter.com/zh/blog/OpenDesign/09-prompt-stack</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/OpenDesign/09-prompt-stack" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/OpenDesign/09-prompt-stack" />
+<lastmod>2026-06-21T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://aiprohunter.com/zh/blog/OpenDesign/10-real-world-workflows</loc>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/OpenDesign/10-real-world-workflows" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/OpenDesign/10-real-world-workflows" />
@@ -9,10 +17,10 @@
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://aiprohunter.com/zh/blog/OpenDesign/09-prompt-stack</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/OpenDesign/09-prompt-stack" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/OpenDesign/09-prompt-stack" />
-<lastmod>2026-06-18T00:00:00.000Z</lastmod>
+<loc>https://aiprohunter.com/zh/blog/OpenDesign/07-five-visual-directions</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/OpenDesign/07-five-visual-directions" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/OpenDesign/07-five-visual-directions" />
+<lastmod>2026-06-15T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -25,10 +33,10 @@
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://aiprohunter.com/zh/blog/OpenDesign/07-five-visual-directions</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/OpenDesign/07-five-visual-directions" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/OpenDesign/07-five-visual-directions" />
-<lastmod>2026-06-12T00:00:00.000Z</lastmod>
+<loc>https://aiprohunter.com/zh/blog/OpenDesign/05-skills-system</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/OpenDesign/05-skills-system" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/OpenDesign/05-skills-system" />
+<lastmod>2026-06-09T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -41,10 +49,11 @@
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://aiprohunter.com/zh/blog/OpenDesign/05-skills-system</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/OpenDesign/05-skills-system" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/OpenDesign/05-skills-system" />
-<lastmod>2026-06-06T00:00:00.000Z</lastmod>
+<loc>https://aiprohunter.com/zh/blog/CCManager/08-ccmanager-status-hooks</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/08-ccmanager-status-hooks" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/08-ccmanager-status-hooks" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/08-ccmanager-status-hooks" />
+<lastmod>2026-06-05T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -53,7 +62,7 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/09-ccmanager-multi-project" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/09-ccmanager-multi-project" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/09-ccmanager-multi-project" />
-<lastmod>2026-06-04T00:00:00.000Z</lastmod>
+<lastmod>2026-06-05T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -61,15 +70,92 @@
 <loc>https://aiprohunter.com/zh/blog/OpenDesign/04-byok-and-multi-agent</loc>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/OpenDesign/04-byok-and-multi-agent" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/OpenDesign/04-byok-and-multi-agent" />
+<lastmod>2026-06-05T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/CCManager/07-ccmanager-config</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/07-ccmanager-config" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/07-ccmanager-config" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/07-ccmanager-config" />
+<lastmod>2026-06-04T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/OpenDesign/02-install-and-quickstart</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/OpenDesign/02-install-and-quickstart" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/OpenDesign/02-install-and-quickstart" />
+<lastmod>2026-06-04T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/OpenDesign/03-six-core-ideas</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/OpenDesign/03-six-core-ideas" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/OpenDesign/03-six-core-ideas" />
+<lastmod>2026-06-04T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/ClaudeSquad/09-real-world-workflows</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/09-real-world-workflows" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/09-real-world-workflows" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/09-real-world-workflows" />
 <lastmod>2026-06-03T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://aiprohunter.com/zh/blog/CCManager/08-ccmanager-status-hooks</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/08-ccmanager-status-hooks" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/08-ccmanager-status-hooks" />
-<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/08-ccmanager-status-hooks" />
+<loc>https://aiprohunter.com/zh/blog/OpenDesign/01-what-is-open-design</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/OpenDesign/01-what-is-open-design" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/OpenDesign/01-what-is-open-design" />
+<lastmod>2026-06-03T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/CCManager/06-ccmanager-multi-ai</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/06-ccmanager-multi-ai" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/06-ccmanager-multi-ai" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/06-ccmanager-multi-ai" />
+<lastmod>2026-06-02T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/ClaudeSquad/08-review-commit-push</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/08-review-commit-push" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/08-review-commit-push" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/08-review-commit-push" />
+<lastmod>2026-06-02T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/CCManager/05-ccmanager-worktree-management</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/05-ccmanager-worktree-management" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/05-ccmanager-worktree-management" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/05-ccmanager-worktree-management" />
+<lastmod>2026-06-01T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/ClaudeSquad/07-configuration-profiles</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/07-configuration-profiles" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/07-configuration-profiles" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/07-configuration-profiles" />
+<lastmod>2026-06-01T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/OpenDesign/00-open-design-beginner-course</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/OpenDesign/00-open-design-beginner-course" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/OpenDesign/00-open-design-beginner-course" />
 <lastmod>2026-06-01T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
@@ -79,7 +165,7 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/09-ccmanager-multi-project" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/09-ccmanager-multi-project" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/09-ccmanager-multi-project" />
-<lastmod>2026-06-04T00:00:00.000Z</lastmod>
+<lastmod>2026-06-05T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -88,6 +174,51 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/08-ccmanager-status-hooks" />
 <xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/08-ccmanager-status-hooks" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/08-ccmanager-status-hooks" />
+<lastmod>2026-06-04T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/CCManager/07-ccmanager-config</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/07-ccmanager-config" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/07-ccmanager-config" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/07-ccmanager-config" />
+<lastmod>2026-06-03T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/ClaudeSquad/09-real-world-workflows</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/09-real-world-workflows" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/09-real-world-workflows" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/09-real-world-workflows" />
+<lastmod>2026-06-03T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/CCManager/06-ccmanager-multi-ai</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/CCManager/06-ccmanager-multi-ai" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/CCManager/06-ccmanager-multi-ai" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/CCManager/06-ccmanager-multi-ai" />
+<lastmod>2026-06-02T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/ClaudeSquad/08-review-commit-push</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/08-review-commit-push" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/08-review-commit-push" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/08-review-commit-push" />
+<lastmod>2026-06-02T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/en/blog/ClaudeSquad/07-configuration-profiles</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/ClaudeSquad/07-configuration-profiles" />
+<xhtml:link rel="alternate" hreflang="en" href="https://aiprohunter.com/en/blog/ClaudeSquad/07-configuration-profiles" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/ClaudeSquad/07-configuration-profiles" />
 <lastmod>2026-06-01T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
