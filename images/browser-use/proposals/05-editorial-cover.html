@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <title>browser-use 05 cover</title>
+    <style>
+      * { box-sizing: border-box; }
+      html, body { width: 1024px; height: 1024px; margin: 0; }
+      body { font-family: "PingFang TC", "Noto Sans TC", sans-serif; }
+      .cover {
+        position: relative;
+        width: 1024px;
+        height: 1024px;
+        overflow: hidden;
+        color: #253039;
+        background: #eee7d9;
+      }
+      .cover::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        opacity: .3;
+        background-image: linear-gradient(#c9beac 1px, transparent 1px), linear-gradient(90deg, #c9beac 1px, transparent 1px);
+        background-size: 98px 98px;
+      }
+      .top {
+        position: absolute;
+        top: 39px;
+        left: 58px;
+        right: 58px;
+        display: flex;
+        justify-content: space-between;
+        border-bottom: 2px solid #253039;
+        padding-bottom: 15px;
+        font: 800 18px/1.2 "Helvetica Neue", sans-serif;
+        letter-spacing: .13em;
+      }
+      .mast {
+        position: absolute;
+        left: 50px;
+        top: 94px;
+        font: 900 109px/.98 Georgia, serif;
+        letter-spacing: -.085em;
+        white-space: nowrap;
+      }
+      .mast span { color: #e7672a; }
+      .kicker {
+        position: absolute;
+        left: 60px;
+        top: 224px;
+        color: #bc4d20;
+        font: 800 22px/1.1 "Helvetica Neue", sans-serif;
+        letter-spacing: .21em;
+      }
+      .stage {
+        position: absolute;
+        top: 283px;
+        left: 0;
+        width: 1024px;
+        height: 411px;
+      }
+      .stage::before {
+        content: "";
+        position: absolute;
+        left: 79px;
+        top: 335px;
+        width: 868px;
+        height: 27px;
+        background: #beaa8f;
+        opacity: .5;
+        filter: blur(12px);
+      }
+      .card {
+        position: absolute;
+        border: 4px solid #253039;
+        box-shadow: 13px 15px 0 #bdad93;
+      }
+      .card-label {
+        font: 900 32px/1 "Helvetica Neue", sans-serif;
+        letter-spacing: .08em;
+      }
+      .terminal {
+        left: 95px;
+        top: 86px;
+        width: 300px;
+        height: 277px;
+        padding: 22px;
+        transform: rotate(-8deg);
+        background: #263739;
+        color: #f4efe4;
+      }
+      .terminal .dots { display: flex; gap: 10px; border-bottom: 2px solid #688280; padding-bottom: 15px; }
+      .terminal .dots i { width: 11px; height: 11px; border-radius: 50%; background: #e9a577; }
+      .terminal .card-label { margin-top: 26px; }
+      .terminal .prompt { margin-top: 23px; color: #f2b17e; font: 700 31px/1.3 Menlo, monospace; }
+      .terminal .line { height: 8px; background: #78908d; margin-top: 16px; width: 72%; }
+      .terminal .line.short { width: 44%; }
+      .python {
+        left: 355px;
+        top: 35px;
+        width: 335px;
+        height: 334px;
+        padding: 26px;
+        transform: rotate(3deg);
+        background: #fffaf0;
+        z-index: 2;
+      }
+      .python .filename { font: 800 21px/1 Menlo, monospace; color: #b44920; border-bottom: 3px solid #cbbca4; padding-bottom: 17px; }
+      .python .card-label { font-size: 82px; margin-top: 35px; letter-spacing: -.08em; color: #253f46; }
+      .python .code { height: 10px; background: #93a7a0; margin-top: 23px; width: 85%; }
+      .python .code.short { width: 62%; margin-top: 15px; }
+      .python .code.tiny { width: 43%; margin-top: 15px; }
+      .mcp {
+        left: 666px;
+        top: 93px;
+        width: 270px;
+        height: 266px;
+        padding: 24px;
+        transform: rotate(9deg);
+        background: #d3e0d5;
+        color: #214840;
+      }
+      .mcp .card-label { margin-top: 12px; font-size: 62px; }
+      .mcp svg { width: 210px; height: 129px; margin-top: 18px; }
+      .bottom {
+        position: absolute;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        height: 330px;
+        background: #23343a;
+        color: #f6f0e6;
+        border-top: 7px solid #e7672a;
+        padding: 21px 60px;
+      }
+      h1 { margin: 0; font-size: 82px; line-height: 1.11; letter-spacing: -.055em; font-weight: 900; }
+      .sub { margin-top: 14px; font-size: 28px; font-weight: 650; color: #d2dfd8; }
+      .foot {
+        position: absolute;
+        bottom: 25px;
+        left: 60px;
+        right: 60px;
+        display: flex;
+        justify-content: space-between;
+        border-top: 1px solid #99aaa4;
+        padding-top: 13px;
+        font: 800 16px/1 "Helvetica Neue", sans-serif;
+        letter-spacing: .14em;
+      }
+    
+  .ed-card { position:absolute; border:4px solid #253039; box-shadow:13px 15px 0 #bdad93; padding:22px; overflow:hidden; }
+  .ed-card-1 { left:95px; top:86px; width:300px; height:277px; transform:rotate(-8deg); background:#263739; color:#f4efe4; }
+  .ed-card-2 { left:355px; top:35px; width:335px; height:334px; transform:rotate(3deg); background:#fffaf0; color:#253f46; z-index:2; }
+  .ed-card-3 { left:666px; top:93px; width:270px; height:266px; transform:rotate(9deg); background:#d3e0d5; color:#214840; }
+  .ed-index { font:800 18px/1.1 'Helvetica Neue',sans-serif; letter-spacing:.09em; border-bottom:2px solid currentColor; padding-bottom:15px; white-space:nowrap; }
+  .ed-symbol { font:900 79px/1 'Helvetica Neue',sans-serif; letter-spacing:-.07em; margin-top:39px; white-space:nowrap; }
+  .ed-card-1 .ed-symbol { color:#f2b17e; font-size:70px; }
+  .ed-card-3 .ed-symbol { color:#e7672a; font-size:69px; }
+  .ed-rule { height:8px; width:77%; margin-top:23px; background:currentColor; opacity:.32; }
+  .ed-rule.short { width:48%; margin-top:13px; }
+  .small-title { font-size:72px; }
+</style>
+  </head>
+  <body>
+    <div class="cover">
+      <div class="top"><span>AI PRO HUNTER / FIELD NOTES</span><span>05 / 10</span></div>
+      <div class="mast">BROWSER<span>·USE</span></div>
+      <div class="kicker">DATA CHECK / TRACE EVERY FIELD BACK</div>
+      <div class="stage"><div class="ed-card ed-card-1"><div class="ed-index">01 / SOURCE</div><div class="ed-symbol">HTML</div><div class="ed-rule"></div><div class="ed-rule short"></div></div><div class="ed-card ed-card-2"><div class="ed-index">02 / EXTRACT</div><div class="ed-symbol">CSV</div><div class="ed-rule"></div><div class="ed-rule short"></div></div><div class="ed-card ed-card-3"><div class="ed-index">03 / COMPARE</div><div class="ed-symbol">✓</div><div class="ed-rule"></div><div class="ed-rule short"></div></div></div><div class="bottom">
+        <h1>資料抓到<br />就對了？</h1>
+        <div class="sub">逐欄對回原始頁面，留下來源</div>
+        <div class="foot"><span>BROWSER USE / FIELD GUIDE</span><span>AI PRO HUNTER</span></div>
+      </div>
+    </div>
+  </body>
+</html>
