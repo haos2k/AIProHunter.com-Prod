@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
 <url>
-<loc>https://aiprohunter.com/zh/blog/Archify/03-keep-diagram-current</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Archify/03-keep-diagram-current" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Archify/03-keep-diagram-current" />
+<loc>https://aiprohunter.com/zh/blog/Archify/04-install-first-diagram</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Archify/04-install-first-diagram" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Archify/04-install-first-diagram" />
 <lastmod>2026-12-12T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
@@ -36,15 +36,7 @@
 <loc>https://aiprohunter.com/zh/blog/Archify/01-codebase-map</loc>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Archify/01-codebase-map" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Archify/01-codebase-map" />
-<lastmod>2026-12-11T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/zh/blog/Archify/02-login-flow-diagram</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Archify/02-login-flow-diagram" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Archify/02-login-flow-diagram" />
-<lastmod>2026-12-11T00:00:00.000Z</lastmod>
+<lastmod>2026-12-12T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>

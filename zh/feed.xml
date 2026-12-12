@@ -29,11 +29,11 @@
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Cline/08-ide-vs-cli</guid>
     </item>
     <item>
-      <title>Archify 的圖要分享給同事，怎麼避免下週就過期？</title>
-      <link>https://aiprohunter.com/zh/blog/Archify/03-keep-diagram-current</link>
-      <description>用一個 API 路徑改動做例子，示範重新生成與差異檢查。</description>
+      <title>Archify 怎麼安裝？從 Agent Skill 到第一張可檢查的圖</title>
+      <link>https://aiprohunter.com/zh/blog/Archify/04-install-first-diagram</link>
+      <description>釐清 Archify 的安裝範圍、Agent 選擇、第一張圖提示詞與交付驗收，避免把 Skill 安裝成功誤認為圖已經正確。</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/03-keep-diagram-current</guid>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/04-install-first-diagram</guid>
     </item>
     <item>
       <title>browser-use 要花多少錢？把模型、瀏覽器、重跑和人工時間分開算</title>
@@ -50,16 +50,9 @@
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Hindsight/09-hindsight-human-review</guid>
     </item>
     <item>
-      <title>用 Archify 畫一條登入流程：圖上每個箭頭有根據嗎？</title>
-      <link>https://aiprohunter.com/zh/blog/Archify/02-login-flow-diagram</link>
-      <description>示範提出繪圖範圍、檢查 JSON 結構、驗證後輸出。</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/02-login-flow-diagram</guid>
-    </item>
-    <item>
-      <title>接手陌生程式庫，Archify 能先畫出哪張地圖？</title>
+      <title>Archify 是什麼？接手陌生程式庫，先畫一條能核對的路徑</title>
       <link>https://aiprohunter.com/zh/blog/Archify/01-codebase-map</link>
-      <description>以一個小網站的請求路徑為例，介紹從程式碼到互動架構圖。</description>
+      <description>從一條 API 請求理解 Archify：它如何把 Agent 整理的結構變成互動 HTML，以及第一張倉庫地圖該如何限制範圍、核對證據。</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/01-codebase-map</guid>
     </item>
@@ -146,6 +139,13 @@
       <description>把安裝、認證、開頁、找欄位與輸出錯誤拆開排查，避免盲目加長 prompt。</description>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run</guid>
+    </item>
+    <item>
+      <title>OpenMontage 幫你剪好後，還要查哪四件事？</title>
+      <link>https://aiprohunter.com/zh/blog/OpenMontage/03-prepublish-checks</link>
+      <description>用同一短片檢查素材權利、配音、字幕和事實。</description>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/OpenMontage/03-prepublish-checks</guid>
     </item>
   </channel>
 </rss>
