@@ -9,6 +9,14 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://aiprohunter.com/zh/blog/browser-use/10-when-to-use-browser-use</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/browser-use/10-when-to-use-browser-use" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/browser-use/10-when-to-use-browser-use" />
+<lastmod>2026-12-12T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://aiprohunter.com/zh/blog/Cline/08-ide-vs-cli</loc>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Cline/08-ide-vs-cli" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Cline/08-ide-vs-cli" />
@@ -41,10 +49,26 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://aiprohunter.com/zh/blog/browser-use/09-cost-and-repeat-runs</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/browser-use/09-cost-and-repeat-runs" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/browser-use/09-cost-and-repeat-runs" />
+<lastmod>2026-12-11T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://aiprohunter.com/zh/blog/Hindsight/09-hindsight-human-review</loc>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Hindsight/09-hindsight-human-review" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Hindsight/09-hindsight-human-review" />
 <lastmod>2026-12-11T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/browser-use/08-local-or-cloud-browser</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/browser-use/08-local-or-cloud-browser" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/browser-use/08-local-or-cloud-browser" />
+<lastmod>2026-12-10T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -97,25 +121,17 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://aiprohunter.com/zh/blog/browser-use/07-cli-or-python</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/browser-use/07-cli-or-python" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/browser-use/07-cli-or-python" />
+<lastmod>2026-12-08T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://aiprohunter.com/zh/blog/Cline/05-test-first-bug-fix</loc>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Cline/05-test-first-bug-fix" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Cline/05-test-first-bug-fix" />
-<lastmod>2026-12-08T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/zh/blog/HyperFrames/02-fifteen-second-intro</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HyperFrames/02-fifteen-second-intro" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HyperFrames/02-fifteen-second-intro" />
-<lastmod>2026-12-08T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/zh/blog/HyperFrames/03-render-quality</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HyperFrames/03-render-quality" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HyperFrames/03-render-quality" />
 <lastmod>2026-12-08T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
@@ -137,10 +153,10 @@
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://aiprohunter.com/zh/blog/HyperFrames/01-html-to-video</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/HyperFrames/01-html-to-video" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/HyperFrames/01-html-to-video" />
-<lastmod>2026-12-07T00:00:00.000Z</lastmod>
+<loc>https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run" />
+<lastmod>2026-12-06T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -165,6 +181,30 @@
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/OpenMontage/03-prepublish-checks" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/OpenMontage/03-prepublish-checks" />
 <lastmod>2026-12-06T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/browser-use/03-logged-in-boundary</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/browser-use/03-logged-in-boundary" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/browser-use/03-logged-in-boundary" />
+<lastmod>2026-12-12T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/browser-use/02-first-python-task</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/browser-use/02-first-python-task" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/browser-use/02-first-python-task" />
+<lastmod>2026-12-12T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/browser-use/01-no-api-browser-task</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/browser-use/01-no-api-browser-task" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/browser-use/01-no-api-browser-task" />
+<lastmod>2026-12-12T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>

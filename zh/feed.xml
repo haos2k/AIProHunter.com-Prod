@@ -8,6 +8,13 @@
     <atom:link href="https://aiprohunter.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>browser-use 值得用嗎？用四種工作情境做採用決定</title>
+      <link>https://aiprohunter.com/zh/blog/browser-use/10-when-to-use-browser-use</link>
+      <description>比較人工操作、網站 API、傳統瀏覽器腳本與 browser-use，給重複網頁任務一套可驗收的決策方法。</description>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/browser-use/10-when-to-use-browser-use</guid>
+    </item>
+    <item>
       <title>Cline 完整實戰案例：講座票額、取消提示與確認內容怎麼交付？</title>
       <link>https://aiprohunter.com/zh/blog/Cline/09-event-site-case</link>
       <description>公開地方藝文講座站的故障起點、五項測試、修正版本和交付清單，示範如何把三個網站問題拆成可簽收的修改。</description>
@@ -29,6 +36,13 @@
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/03-keep-diagram-current</guid>
     </item>
     <item>
+      <title>browser-use 要花多少錢？把模型、瀏覽器、重跑和人工時間分開算</title>
+      <link>https://aiprohunter.com/zh/blog/browser-use/09-cost-and-repeat-runs</link>
+      <description>用可重複的紀錄表估算 browser-use 任務成本，避免把開源函式庫誤認成零成本自動化。</description>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/browser-use/09-cost-and-repeat-runs</guid>
+    </item>
+    <item>
       <title>AI 寫好就能發嗎？用 Hindsight 草稿做人工安全查核</title>
       <link>https://aiprohunter.com/zh/blog/Hindsight/09-hindsight-human-review</link>
       <description>以實際生成的錯誤貼文為例，逐句查核價格、供應日、營業時間和未批准促銷。</description>
@@ -48,6 +62,13 @@
       <description>以一個小網站的請求路徑為例，介紹從程式碼到互動架構圖。</description>
       <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/01-codebase-map</guid>
+    </item>
+    <item>
+      <title>browser-use 用本機還是雲端瀏覽器？先分清資料和執行環境</title>
+      <link>https://aiprohunter.com/zh/blog/browser-use/08-local-or-cloud-browser</link>
+      <description>比較 browser-use 1.0 預設雲端瀏覽器、本機 Chromium 與已登入 Chrome 的環境差異和資料界線。</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/browser-use/08-local-or-cloud-browser</guid>
     </item>
     <item>
       <title>VoiceStudio 可以複製聲音，但這份授權先看清楚</title>
@@ -92,18 +113,11 @@
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Hindsight/08-hindsight-weekly-content-workflow</guid>
     </item>
     <item>
-      <title>HyperFrames 影片看起來卡卡的？先檢查這三個地方</title>
-      <link>https://aiprohunter.com/zh/blog/HyperFrames/03-render-quality</link>
-      <description>用同一片頭追字體載入、影格節奏和素材尺寸。</description>
+      <title>browser-use CLI、Python、MCP 怎麼選？從你要交付的工作決定</title>
+      <link>https://aiprohunter.com/zh/blog/browser-use/07-cli-or-python</link>
+      <description>比較 browser-use 的 CLI、Python 函式庫與 MCP 入口，依一次性任務、可重跑程式和既有 agent 工作流選擇。</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/HyperFrames/03-render-quality</guid>
-    </item>
-    <item>
-      <title>用 HyperFrames 做一支 15 秒產品片頭：從 HTML 到輸出</title>
-      <link>https://aiprohunter.com/zh/blog/HyperFrames/02-fifteen-second-intro</link>
-      <description>示範最小可運行範例、字體與動作設定，以及渲染後檢查。</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/HyperFrames/02-fifteen-second-intro</guid>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/browser-use/07-cli-or-python</guid>
     </item>
     <item>
       <title>第一次用 Cline 修 bug：先有失敗測試，再看懂 diff</title>
@@ -111,13 +125,6 @@
       <description>以可重做的接案報價計算器為例，讓小數金額測試從紅燈變綠燈，並教你審查 Cline 的最小修改。</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Cline/05-test-first-bug-fix</guid>
-    </item>
-    <item>
-      <title>把網頁動畫直接做成影片？HyperFrames 的入口比想像簡單</title>
-      <link>https://aiprohunter.com/zh/blog/HyperFrames/01-html-to-video</link>
-      <description>以產品功能卡片動畫說明 HTML/CSS 到影片的路徑。</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/HyperFrames/01-html-to-video</guid>
     </item>
     <item>
       <title>Knowledge Banks 怎麼用？共享規則與客戶私有資料的界線</title>
@@ -134,18 +141,11 @@
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Cline/04-approval-auto-approve</guid>
     </item>
     <item>
-      <title>OpenMontage 幫你剪好後，還要查哪四件事？</title>
-      <link>https://aiprohunter.com/zh/blog/OpenMontage/03-prepublish-checks</link>
-      <description>用同一短片檢查素材權利、配音、字幕和事實。</description>
+      <title>browser-use 跑失敗怎麼查？先定位卡住的那一步</title>
+      <link>https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run</link>
+      <description>把安裝、認證、開頁、找欄位與輸出錯誤拆開排查，避免盲目加長 prompt。</description>
       <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/OpenMontage/03-prepublish-checks</guid>
-    </item>
-    <item>
-      <title>用 OpenMontage 做 30 秒工具短片：每一步會產出什麼？</title>
-      <link>https://aiprohunter.com/zh/blog/OpenMontage/02-thirty-second-demo</link>
-      <description>安排可複做的最小示範，列出輸入素材、配置、各階段輸出與最後驗收。</description>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/OpenMontage/02-thirty-second-demo</guid>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run</guid>
     </item>
   </channel>
 </rss>
