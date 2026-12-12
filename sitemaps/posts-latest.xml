@@ -89,10 +89,26 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://aiprohunter.com/zh/blog/DeerFlow/08-deployment-checklist</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeerFlow/08-deployment-checklist" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeerFlow/08-deployment-checklist" />
+<lastmod>2026-12-10T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://aiprohunter.com/zh/blog/VoiceStudio/03-voice-license</loc>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/VoiceStudio/03-voice-license" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/VoiceStudio/03-voice-license" />
 <lastmod>2026-12-10T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/DeerFlow/07-mcp-and-extensions</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeerFlow/07-mcp-and-extensions" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeerFlow/07-mcp-and-extensions" />
+<lastmod>2026-12-09T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
 </url>
@@ -145,6 +161,14 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://aiprohunter.com/zh/blog/DeerFlow/06-memory-and-projects</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeerFlow/06-memory-and-projects" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeerFlow/06-memory-and-projects" />
+<lastmod>2026-12-08T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run</loc>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run" />
@@ -156,6 +180,14 @@
 <loc>https://aiprohunter.com/zh/blog/Cline/04-approval-auto-approve</loc>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Cline/04-approval-auto-approve" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Cline/04-approval-auto-approve" />
+<lastmod>2026-12-07T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/DeerFlow/05-skills-and-approval</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeerFlow/05-skills-and-approval" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeerFlow/05-skills-and-approval" />
 <lastmod>2026-12-07T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
@@ -180,6 +212,14 @@
 <loc>https://aiprohunter.com/zh/blog/Cline/03-plan-act-task-card</loc>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Cline/03-plan-act-task-card" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Cline/03-plan-act-task-card" />
+<lastmod>2026-12-06T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>https://aiprohunter.com/zh/blog/DeerFlow/04-install-first-run</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeerFlow/04-install-first-run" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeerFlow/04-install-first-run" />
 <lastmod>2026-12-06T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>

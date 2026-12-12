@@ -78,6 +78,13 @@
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/VoiceStudio/03-voice-license</guid>
     </item>
     <item>
+      <title>DeerFlow 能給團隊共用嗎？部署前檢查八個權限邊界</title>
+      <link>https://aiprohunter.com/zh/blog/DeerFlow/08-deployment-checklist</link>
+      <description>從本機試用搬到團隊環境前，核對 DeerFlow 的網路入口、管理員、沙盒、工具批准、資料隔離與更新方式。</description>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/DeerFlow/08-deployment-checklist</guid>
+    </item>
+    <item>
       <title>Cline Rules 怎麼寫？讓 AI 記住專案禁區與驗收方式</title>
       <link>https://aiprohunter.com/zh/blog/Cline/07-cline-rules</link>
       <description>以診所網站維護為例，寫一份短而可測的 Cline Rules，避免改版時誤改醫療資訊與預約電話。</description>
@@ -120,6 +127,13 @@
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Hindsight/08-hindsight-weekly-content-workflow</guid>
     </item>
     <item>
+      <title>DeerFlow 接 MCP 還是 Extension？先看誰能執行程式碼</title>
+      <link>https://aiprohunter.com/zh/blog/DeerFlow/07-mcp-and-extensions</link>
+      <description>以外部文件搜尋為例，分辨 DeerFlow 的 MCP server、Skill 和 plugin Extension，理解設定位置與執行權限。</description>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/DeerFlow/07-mcp-and-extensions</guid>
+    </item>
+    <item>
       <title>browser-use CLI、Python、MCP 怎麼選？從你要交付的工作決定</title>
       <link>https://aiprohunter.com/zh/blog/browser-use/07-cli-or-python</link>
       <description>比較 browser-use 的 CLI、Python 函式庫與 MCP 入口，依一次性任務、可重跑程式和既有 agent 工作流選擇。</description>
@@ -127,25 +141,11 @@
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/browser-use/07-cli-or-python</guid>
     </item>
     <item>
-      <title>第一次用 Cline 修 bug：先有失敗測試，再看懂 diff</title>
-      <link>https://aiprohunter.com/zh/blog/Cline/05-test-first-bug-fix</link>
-      <description>以可重做的接案報價計算器為例，讓小數金額測試從紅燈變綠燈，並教你審查 Cline 的最小修改。</description>
+      <title>DeerFlow 記憶與 Projects 怎麼分？別讓舊資料變成新事實</title>
+      <link>https://aiprohunter.com/zh/blog/DeerFlow/06-memory-and-projects</link>
+      <description>理解 DeerFlow 的長期記憶、Project 規則與對話壓縮，設計研究專案的資料更新和查核方法。</description>
       <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Cline/05-test-first-bug-fix</guid>
-    </item>
-    <item>
-      <title>browser-use 跑失敗怎麼查？先定位卡住的那一步</title>
-      <link>https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run</link>
-      <description>把安裝、認證、開頁、找欄位與輸出錯誤拆開排查，避免盲目加長 prompt。</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/browser-use/06-debug-failed-run</guid>
-    </item>
-    <item>
-      <title>用 Postiz 排一週貼文：草稿、時區與失敗狀態怎麼查</title>
-      <link>https://aiprohunter.com/zh/blog/Postiz/02-weekly-schedule</link>
-      <description>用三則示意貼文安排一週日曆，分清草稿、排程、立即發佈，以及時區、改期與平台錯誤的檢查方法。</description>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Postiz/02-weekly-schedule</guid>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/DeerFlow/06-memory-and-projects</guid>
     </item>
   </channel>
 </rss>

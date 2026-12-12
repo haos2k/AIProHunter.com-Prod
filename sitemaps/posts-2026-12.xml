@@ -17,6 +17,14 @@
 <priority>0.8</priority>
 </url>
 <url>
+<loc>https://aiprohunter.com/zh/blog/DeerFlow/03-sandbox-boundary</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeerFlow/03-sandbox-boundary" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeerFlow/03-sandbox-boundary" />
+<lastmod>2026-12-05T00:00:00.000Z</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
 <loc>https://aiprohunter.com/zh/blog/Hindsight/06-hindsight-observations-pages</loc>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/Hindsight/06-hindsight-observations-pages" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/Hindsight/06-hindsight-observations-pages" />
@@ -41,9 +49,9 @@
 <priority>0.8</priority>
 </url>
 <url>
-<loc>https://aiprohunter.com/zh/blog/DeerFlow/03-sandbox-boundary</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeerFlow/03-sandbox-boundary" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeerFlow/03-sandbox-boundary" />
+<loc>https://aiprohunter.com/zh/blog/DeerFlow/02-verify-research-report</loc>
+<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeerFlow/02-verify-research-report" />
+<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeerFlow/02-verify-research-report" />
 <lastmod>2026-12-04T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
@@ -68,14 +76,6 @@
 <loc>https://aiprohunter.com/zh/blog/DeerFlow/01-research-delegation</loc>
 <xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeerFlow/01-research-delegation" />
 <xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeerFlow/01-research-delegation" />
-<lastmod>2026-12-03T00:00:00.000Z</lastmod>
-<changefreq>monthly</changefreq>
-<priority>0.8</priority>
-</url>
-<url>
-<loc>https://aiprohunter.com/zh/blog/DeerFlow/02-verify-research-report</loc>
-<xhtml:link rel="alternate" hreflang="x-default" href="https://aiprohunter.com/zh/blog/DeerFlow/02-verify-research-report" />
-<xhtml:link rel="alternate" hreflang="zh" href="https://aiprohunter.com/zh/blog/DeerFlow/02-verify-research-report" />
 <lastmod>2026-12-03T00:00:00.000Z</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.8</priority>
