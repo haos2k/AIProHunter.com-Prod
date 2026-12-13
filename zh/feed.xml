@@ -8,6 +8,34 @@
     <atom:link href="https://aiprohunter.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>Pipecat 第一個語音 FAQ：用現行 Quickstart 在瀏覽器跑起來</title>
+      <link>https://aiprohunter.com/zh/blog/Pipecat/02-first-voice-faq</link>
+      <description>依 Pipecat 官方 Quickstart 準備 Python、uv 與三個服務金鑰，建立本機瀏覽器語音 bot，並用三題小店 FAQ 驗收。</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/02-first-voice-faq</guid>
+    </item>
+    <item>
+      <title>Pipecat 是什麼？語音助理慢半拍，先把等待拆開看</title>
+      <link>https://aiprohunter.com/zh/blog/Pipecat/01-voice-latency</link>
+      <description>以小店語音 FAQ 為例，理解 Pipecat 的即時語音管線、STT／LLM／TTS／傳輸各段延遲，以及第一輪該記哪些證據。</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/01-voice-latency</guid>
+    </item>
+    <item>
+      <title>Hindsight 值得導入嗎？十篇實測後的時間與成本檢查</title>
+      <link>https://aiprohunter.com/zh/blog/Hindsight/10-hindsight-adoption-checklist</link>
+      <description>整理本機實測的模型耗時、tokens、人工修改需求，教讀者估算內容服務是否值得採用。</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Hindsight/10-hindsight-adoption-checklist</guid>
+    </item>
+    <item>
+      <title>Archify 十種圖型怎麼選？先問讀者要看結構、順序還是變化</title>
+      <link>https://aiprohunter.com/zh/blog/Archify/05-choose-diagram-type</link>
+      <description>用同一個登入系統比較 architecture、workflow、sequence、dataflow 等 Archify 圖型，整理十種圖的選擇方法與常見誤用。</description>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/05-choose-diagram-type</guid>
+    </item>
+    <item>
       <title>browser-use 值得用嗎？用四種工作情境做採用決定</title>
       <link>https://aiprohunter.com/zh/blog/browser-use/10-when-to-use-browser-use</link>
       <description>比較人工操作、網站 API、傳統瀏覽器腳本與 browser-use，給重複網頁任務一套可驗收的決策方法。</description>
@@ -118,34 +146,6 @@
       <description>用一份示意 AI 草稿建立來源、圖像、帳號與排程四道人工驗收，讓草稿能改、能退，不直接變成公開貼文。</description>
       <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Postiz/03-ai-draft-review</guid>
-    </item>
-    <item>
-      <title>把 Hindsight 接進每週內容工作：從記憶到三則貼文</title>
-      <link>https://aiprohunter.com/zh/blog/Hindsight/08-hindsight-weekly-content-workflow</link>
-      <description>將每週三則社群貼文的資料收集、記憶查詢、草稿產生和人工審核整理成可複用流程。</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Hindsight/08-hindsight-weekly-content-workflow</guid>
-    </item>
-    <item>
-      <title>DeerFlow 接 MCP 還是 Extension？先看誰能執行程式碼</title>
-      <link>https://aiprohunter.com/zh/blog/DeerFlow/07-mcp-and-extensions</link>
-      <description>以外部文件搜尋為例，分辨 DeerFlow 的 MCP server、Skill 和 plugin Extension，理解設定位置與執行權限。</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/DeerFlow/07-mcp-and-extensions</guid>
-    </item>
-    <item>
-      <title>browser-use CLI、Python、MCP 怎麼選？從你要交付的工作決定</title>
-      <link>https://aiprohunter.com/zh/blog/browser-use/07-cli-or-python</link>
-      <description>比較 browser-use 的 CLI、Python 函式庫與 MCP 入口，依一次性任務、可重跑程式和既有 agent 工作流選擇。</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/browser-use/07-cli-or-python</guid>
-    </item>
-    <item>
-      <title>DeerFlow 記憶與 Projects 怎麼分？別讓舊資料變成新事實</title>
-      <link>https://aiprohunter.com/zh/blog/DeerFlow/06-memory-and-projects</link>
-      <description>理解 DeerFlow 的長期記憶、Project 規則與對話壓縮，設計研究專案的資料更新和查核方法。</description>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/DeerFlow/06-memory-and-projects</guid>
     </item>
   </channel>
 </rss>
