@@ -8,6 +8,34 @@
     <atom:link href="https://aiprohunter.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>Pipecat 的 Transport 與 RTVI：瀏覽器聽得到，不代表前後端狀態對齊</title>
+      <link>https://aiprohunter.com/zh/blog/Pipecat/05-browser-transport-rtvi</link>
+      <description>分清 Pipecat 音訊 transport、瀏覽器 client 與 RTVI 訊息協定，用連線、轉錄、播放三個驗收點定位問題。</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/05-browser-transport-rtvi</guid>
+    </item>
+    <item>
+      <title>Pipecat 的 Frame、Processor、Pipeline 是什麼？從一句 FAQ 追到播音</title>
+      <link>https://aiprohunter.com/zh/blog/Pipecat/04-frames-and-pipeline</link>
+      <description>用一句小店 FAQ 拆解 Pipecat frame 的資料與控制訊號、processor 職責與 pipeline 順序，建立可排錯的語音路徑圖。</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/04-frames-and-pipeline</guid>
+    </item>
+    <item>
+      <title>Cline 值得用嗎？把模型費、人工審查和返工算進接案毛利</title>
+      <link>https://aiprohunter.com/zh/blog/Cline/10-roi-decision</link>
+      <description>以線上課程頁每月維護為例，教你分開記錄等待與人工工時、模型用量和返工，再用同範圍比較判斷是否省時。</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Cline/10-roi-decision</guid>
+    </item>
+    <item>
+      <title>用 Archify 畫登入流程：圖上每個箭頭都找得到程式碼嗎？</title>
+      <link>https://aiprohunter.com/zh/blog/Archify/02-login-flow-diagram</link>
+      <description>以假想網站的登入成功與失敗路徑，示範如何限定 Archify sequence 圖的範圍、標註來源、驗證箭頭與處理未確認的呼叫。</description>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/02-login-flow-diagram</guid>
+    </item>
+    <item>
       <title>Pipecat 第一個語音 FAQ：用現行 Quickstart 在瀏覽器跑起來</title>
       <link>https://aiprohunter.com/zh/blog/Pipecat/02-first-voice-faq</link>
       <description>依 Pipecat 官方 Quickstart 準備 Python、uv 與三個服務金鑰，建立本機瀏覽器語音 bot，並用三題小店 FAQ 驗收。</description>
@@ -118,34 +146,6 @@
       <description>以診所網站維護為例，寫一份短而可測的 Cline Rules，避免改版時誤改醫療資訊與預約電話。</description>
       <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Cline/07-cline-rules</guid>
-    </item>
-    <item>
-      <title>Cline Checkpoint 與 Git：手機版改壞後，怎麼退回安全版本？</title>
-      <link>https://aiprohunter.com/zh/blog/Cline/06-checkpoints-and-git</link>
-      <description>用活動報名頁按鈕被遮住的情境，分清 Cline checkpoint、Git commit 與畫面驗收，練習有範圍地回復。</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Cline/06-checkpoints-and-git</guid>
-    </item>
-    <item>
-      <title>用 VoiceStudio 試一段繁中旁白：先聽這三個地方</title>
-      <link>https://aiprohunter.com/zh/blog/VoiceStudio/02-traditional-chinese-test</link>
-      <description>示範用同一短稿測斷句、專有名詞和語速。</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/VoiceStudio/02-traditional-chinese-test</guid>
-    </item>
-    <item>
-      <title>想替教學影片配音，VoiceStudio 能把哪一步留在本機？</title>
-      <link>https://aiprohunter.com/zh/blog/VoiceStudio/01-local-narration</link>
-      <description>以一段 30 秒中文旁白為例介紹本機文字轉語音與輸出。</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/VoiceStudio/01-local-narration</guid>
-    </item>
-    <item>
-      <title>Postiz 接 AI 產文後，哪一步一定要人來看？</title>
-      <link>https://aiprohunter.com/zh/blog/Postiz/03-ai-draft-review</link>
-      <description>用一份示意 AI 草稿建立來源、圖像、帳號與排程四道人工驗收，讓草稿能改、能退，不直接變成公開貼文。</description>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Postiz/03-ai-draft-review</guid>
     </item>
   </channel>
 </rss>
