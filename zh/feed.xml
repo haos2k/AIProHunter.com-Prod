@@ -8,6 +8,62 @@
     <atom:link href="https://aiprohunter.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>Postiz 自動化怎麼選：RSS 草稿還是 Public API？</title>
+      <link>https://aiprohunter.com/zh/blog/Postiz/07-rss-api-automation</link>
+      <description>用部落格更新變成社群草稿的例子，比較 RSS auto-post 與 Public API 的輸入、控制力、查錯和人工審核位置。</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Postiz/07-rss-api-automation</guid>
+    </item>
+    <item>
+      <title>Firecrawl JSON 擷取實戰：把手作市集攤位名單整理成表格</title>
+      <link>https://aiprohunter.com/zh/blog/Firecrawl/05-json-extraction</link>
+      <description>用公開市集攤位頁實測 Firecrawl JSON schema，展示成功取得資料與空陣列的失敗案例，並建立 CSV 複核流程。</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Firecrawl/05-json-extraction</guid>
+    </item>
+    <item>
+      <title>Firecrawl Search 實戰：替公共自行車研究找到原始資料入口</title>
+      <link>https://aiprohunter.com/zh/blog/Firecrawl/04-search-find-sources</link>
+      <description>從未知網址開始，用 Firecrawl Search 找公共自行車資料候選頁，再用官方發布單位與更新日期篩選來源。</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Firecrawl/04-search-find-sources</guid>
+    </item>
+    <item>
+      <title>Archify finalize 檢查了什麼？圖能開啟，仍不代表內容正確</title>
+      <link>https://aiprohunter.com/zh/blog/Archify/06-finalize-and-verify</link>
+      <description>理解 Archify 的 typed JSON、validate、deliver、check 與 browser-check，並用一張圖的兩份驗收清單分開處理版面和事實。</description>
+      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/06-finalize-and-verify</guid>
+    </item>
+    <item>
+      <title>Pipecat 值得部署嗎？本機、Cloud、自架與每通語音成本怎麼選</title>
+      <link>https://aiprohunter.com/zh/blog/Pipecat/08-deployment-cost-decision</link>
+      <description>從已驗收的小店 FAQ 原型，判斷 Pipecat 本機開發、正式託管、自架與 Cloud 的責任差異，列出模型、音訊、傳輸和人工成本。</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/08-deployment-cost-decision</guid>
+    </item>
+    <item>
+      <title>Pipecat 語音 Agent 怎麼驗收？Evals、逐段指標與人工聽測一起看</title>
+      <link>https://aiprohunter.com/zh/blog/Pipecat/07-evals-and-observability</link>
+      <description>把小店 FAQ、拒答與插話變成 Pipecat Evals 情境，分清文字測試、真實音訊路徑、延遲指標和人工聽測各自能證明什麼。</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/07-evals-and-observability</guid>
+    </item>
+    <item>
+      <title>Pipecat Flows 怎麼設計 FAQ？把已知答案、追問與轉人工分成節點</title>
+      <link>https://aiprohunter.com/zh/blog/Pipecat/06-flows-for-faq</link>
+      <description>以三題小店 FAQ 與一題資料不足問題設計 Pipecat Flows，分清 pipeline 與對話節點、宣告式設定與程式式流程的用途。</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/06-flows-for-faq</guid>
+    </item>
+    <item>
+      <title>Pipecat 語音客服上線前，插話、沉默與斷線要怎麼測？</title>
+      <link>https://aiprohunter.com/zh/blog/Pipecat/03-interruption-testing</link>
+      <description>以小店 FAQ bot 設計 Pipecat 的插話、空轉錄、沉默與斷線測試，記錄預期、實際與恢復方式，而非只說對話自然。</description>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/03-interruption-testing</guid>
+    </item>
+    <item>
       <title>Pipecat 的 Transport 與 RTVI：瀏覽器聽得到，不代表前後端狀態對齊</title>
       <link>https://aiprohunter.com/zh/blog/Pipecat/05-browser-transport-rtvi</link>
       <description>分清 Pipecat 音訊 transport、瀏覽器 client 與 RTVI 訊息協定，用連線、轉錄、播放三個驗收點定位問題。</description>
@@ -90,62 +146,6 @@
       <description>釐清 Archify 的安裝範圍、Agent 選擇、第一張圖提示詞與交付驗收，避免把 Skill 安裝成功誤認為圖已經正確。</description>
       <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/04-install-first-diagram</guid>
-    </item>
-    <item>
-      <title>browser-use 要花多少錢？把模型、瀏覽器、重跑和人工時間分開算</title>
-      <link>https://aiprohunter.com/zh/blog/browser-use/09-cost-and-repeat-runs</link>
-      <description>用可重複的紀錄表估算 browser-use 任務成本，避免把開源函式庫誤認成零成本自動化。</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/browser-use/09-cost-and-repeat-runs</guid>
-    </item>
-    <item>
-      <title>Postiz MCP 怎麼讓 AI agent 建草稿，卻不讓它直接發文？</title>
-      <link>https://aiprohunter.com/zh/blog/Postiz/06-mcp-agent-drafts</link>
-      <description>從列出 integration、讀取平台 schema 到建立草稿，拆解 Postiz MCP 的工具邊界與人工確認點。</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Postiz/06-mcp-agent-drafts</guid>
-    </item>
-    <item>
-      <title>AI 寫好就能發嗎？用 Hindsight 草稿做人工安全查核</title>
-      <link>https://aiprohunter.com/zh/blog/Hindsight/09-hindsight-human-review</link>
-      <description>以實際生成的錯誤貼文為例，逐句查核價格、供應日、營業時間和未批准促銷。</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Hindsight/09-hindsight-human-review</guid>
-    </item>
-    <item>
-      <title>Archify 是什麼？接手陌生程式庫，先畫一條能核對的路徑</title>
-      <link>https://aiprohunter.com/zh/blog/Archify/01-codebase-map</link>
-      <description>從一條 API 請求理解 Archify：它如何把 Agent 整理的結構變成互動 HTML，以及第一張倉庫地圖該如何限制範圍、核對證據。</description>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/01-codebase-map</guid>
-    </item>
-    <item>
-      <title>browser-use 用本機還是雲端瀏覽器？先分清資料和執行環境</title>
-      <link>https://aiprohunter.com/zh/blog/browser-use/08-local-or-cloud-browser</link>
-      <description>比較 browser-use 1.0 預設雲端瀏覽器、本機 Chromium 與已登入 Chrome 的環境差異和資料界線。</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/browser-use/08-local-or-cloud-browser</guid>
-    </item>
-    <item>
-      <title>VoiceStudio 可以複製聲音，但這份授權先看清楚</title>
-      <link>https://aiprohunter.com/zh/blog/VoiceStudio/03-voice-license</link>
-      <description>用「替自己的課程配音」作案例，拆開應用授權、模型權重與聲音同意。</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/VoiceStudio/03-voice-license</guid>
-    </item>
-    <item>
-      <title>DeerFlow 能給團隊共用嗎？部署前檢查八個權限邊界</title>
-      <link>https://aiprohunter.com/zh/blog/DeerFlow/08-deployment-checklist</link>
-      <description>從本機試用搬到團隊環境前，核對 DeerFlow 的網路入口、管理員、沙盒、工具批准、資料隔離與更新方式。</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/DeerFlow/08-deployment-checklist</guid>
-    </item>
-    <item>
-      <title>Cline Rules 怎麼寫？讓 AI 記住專案禁區與驗收方式</title>
-      <link>https://aiprohunter.com/zh/blog/Cline/07-cline-rules</link>
-      <description>以診所網站維護為例，寫一份短而可測的 Cline Rules，避免改版時誤改醫療資訊與預約電話。</description>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Cline/07-cline-rules</guid>
     </item>
   </channel>
 </rss>
