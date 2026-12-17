@@ -8,6 +8,34 @@
     <atom:link href="https://aiprohunter.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>Firecrawl Interact 教學：議程藏在「載入更多」之後怎麼辦？</title>
+      <link>https://aiprohunter.com/zh/blog/Firecrawl/07-interact-dynamic-pages</link>
+      <description>以公開設計年會議程為練習，先比較初始頁與互動後頁，再評估何時值得用 Firecrawl Interact。</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Firecrawl/07-interact-dynamic-pages</guid>
+    </item>
+    <item>
+      <title>Firecrawl Batch Scrape：已知出版社網址時，怎麼批次檢查新書頁？</title>
+      <link>https://aiprohunter.com/zh/blog/Firecrawl/06-batch-known-urls</link>
+      <description>替獨立書店規劃有限網址的 Batch Scrape，含 URL 清單、結果狀態、重試表和人工核對，清楚區分文件流程與本站實測。</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Firecrawl/06-batch-known-urls</guid>
+    </item>
+    <item>
+      <title>Archify 的 Explainer、PR 圖解與 Story：同一份發現怎麼交給不同讀者？</title>
+      <link>https://aiprohunter.com/zh/blog/Archify/08-explainer-pr-story</link>
+      <description>比較 Archify 的一頁式 Explainer、PR／MR 變更圖解與 Story 導覽，從讀者問題選擇交付格式，避免把示意圖當成審查結論。</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/08-explainer-pr-story</guid>
+    </item>
+    <item>
+      <title>Archify Code Analysis 怎麼看？從星圖找循環依賴與架構熱點</title>
+      <link>https://aiprohunter.com/zh/blog/Archify/07-code-analysis</link>
+      <description>理解 Archify Architecture Diagnosis 的靜態掃描、Atlas 與原始碼證據，學會把循環依賴與耦合發現變成可查核的修復任務。</description>
+      <pubDate>Thu, 17 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/07-code-analysis</guid>
+    </item>
+    <item>
       <title>Postiz 自動化怎麼選：RSS 草稿還是 Public API？</title>
       <link>https://aiprohunter.com/zh/blog/Postiz/07-rss-api-automation</link>
       <description>用部落格更新變成社群草稿的例子，比較 RSS auto-post 與 Public API 的輸入、控制力、查錯和人工審核位置。</description>
@@ -118,34 +146,6 @@
       <description>用同一個登入系統比較 architecture、workflow、sequence、dataflow 等 Archify 圖型，整理十種圖的選擇方法與常見誤用。</description>
       <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/05-choose-diagram-type</guid>
-    </item>
-    <item>
-      <title>browser-use 值得用嗎？用四種工作情境做採用決定</title>
-      <link>https://aiprohunter.com/zh/blog/browser-use/10-when-to-use-browser-use</link>
-      <description>比較人工操作、網站 API、傳統瀏覽器腳本與 browser-use，給重複網頁任務一套可驗收的決策方法。</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/browser-use/10-when-to-use-browser-use</guid>
-    </item>
-    <item>
-      <title>Cline 完整實戰案例：講座票額、取消提示與確認內容怎麼交付？</title>
-      <link>https://aiprohunter.com/zh/blog/Cline/09-event-site-case</link>
-      <description>公開地方藝文講座站的故障起點、五項測試、修正版本和交付清單，示範如何把三個網站問題拆成可簽收的修改。</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Cline/09-event-site-case</guid>
-    </item>
-    <item>
-      <title>Cline IDE 還是 CLI？用職缺頁連結檢查選對工作入口</title>
-      <link>https://aiprohunter.com/zh/blog/Cline/08-ide-vs-cli</link>
-      <description>以人資團隊的失效職缺連結為例，比較 Cline IDE 與 CLI 的人工審查、一次性報告與自動化邊界。</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Cline/08-ide-vs-cli</guid>
-    </item>
-    <item>
-      <title>Archify 怎麼安裝？從 Agent Skill 到第一張可檢查的圖</title>
-      <link>https://aiprohunter.com/zh/blog/Archify/04-install-first-diagram</link>
-      <description>釐清 Archify 的安裝範圍、Agent 選擇、第一張圖提示詞與交付驗收，避免把 Skill 安裝成功誤認為圖已經正確。</description>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/04-install-first-diagram</guid>
     </item>
   </channel>
 </rss>
