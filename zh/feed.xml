@@ -8,6 +8,34 @@
     <atom:link href="https://aiprohunter.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>Postiz 用 Cloud 還是自架？先算平台授權與維運成本</title>
+      <link>https://aiprohunter.com/zh/blog/Postiz/08-cloud-or-self-host</link>
+      <description>比較 Postiz Cloud 和 self-host 的連線、資料、依賴服務及維運責任，提供一週小試跑後的選擇準則。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Postiz/08-cloud-or-self-host</guid>
+    </item>
+    <item>
+      <title>Firecrawl Cloud、Local、自架怎麼選？把 credits 與人工時間算清楚</title>
+      <link>https://aiprohunter.com/zh/blog/Firecrawl/10-cost-hosting-decision</link>
+      <description>以採購顧問整理公開型錄的假設案例，建立 Firecrawl Cloud、Local 與自架方案的成本表，包含擷取、重試、覆核與維運。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Firecrawl/10-cost-hosting-decision</guid>
+    </item>
+    <item>
+      <title>Firecrawl 監控公開頁面：補助截止日變動，怎麼避免漏通知？</title>
+      <link>https://aiprohunter.com/zh/blog/Firecrawl/09-monitor-changes</link>
+      <description>用非營利組織追蹤補助頁的情境，設計截止日與資格條件的監控、人工覆核和通知責任，不把所有文字變動都當重要事件。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Firecrawl/09-monitor-changes</guid>
+    </item>
+    <item>
+      <title>Firecrawl MCP、SDK、CLI 怎麼選？用框架升級查文件做決策</title>
+      <link>https://aiprohunter.com/zh/blog/Firecrawl/08-mcp-sdk-cli</link>
+      <description>開發者要查框架升級指南時，如何依一次性查詢、程式管線或 coding agent 任務選 Firecrawl CLI、SDK 或 MCP。</description>
+      <pubDate>Fri, 18 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Firecrawl/08-mcp-sdk-cli</guid>
+    </item>
+    <item>
       <title>Firecrawl Interact 教學：議程藏在「載入更多」之後怎麼辦？</title>
       <link>https://aiprohunter.com/zh/blog/Firecrawl/07-interact-dynamic-pages</link>
       <description>以公開設計年會議程為練習，先比較初始頁與互動後頁，再評估何時值得用 Firecrawl Interact。</description>
@@ -118,34 +146,6 @@
       <description>以假想網站的登入成功與失敗路徑，示範如何限定 Archify sequence 圖的範圍、標註來源、驗證箭頭與處理未確認的呼叫。</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/02-login-flow-diagram</guid>
-    </item>
-    <item>
-      <title>Pipecat 第一個語音 FAQ：用現行 Quickstart 在瀏覽器跑起來</title>
-      <link>https://aiprohunter.com/zh/blog/Pipecat/02-first-voice-faq</link>
-      <description>依 Pipecat 官方 Quickstart 準備 Python、uv 與三個服務金鑰，建立本機瀏覽器語音 bot，並用三題小店 FAQ 驗收。</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/02-first-voice-faq</guid>
-    </item>
-    <item>
-      <title>Pipecat 是什麼？語音助理慢半拍，先把等待拆開看</title>
-      <link>https://aiprohunter.com/zh/blog/Pipecat/01-voice-latency</link>
-      <description>以小店語音 FAQ 為例，理解 Pipecat 的即時語音管線、STT／LLM／TTS／傳輸各段延遲，以及第一輪該記哪些證據。</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/01-voice-latency</guid>
-    </item>
-    <item>
-      <title>Hindsight 值得導入嗎？十篇實測後的時間與成本檢查</title>
-      <link>https://aiprohunter.com/zh/blog/Hindsight/10-hindsight-adoption-checklist</link>
-      <description>整理本機實測的模型耗時、tokens、人工修改需求，教讀者估算內容服務是否值得採用。</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Hindsight/10-hindsight-adoption-checklist</guid>
-    </item>
-    <item>
-      <title>Archify 十種圖型怎麼選？先問讀者要看結構、順序還是變化</title>
-      <link>https://aiprohunter.com/zh/blog/Archify/05-choose-diagram-type</link>
-      <description>用同一個登入系統比較 architecture、workflow、sequence、dataflow 等 Archify 圖型，整理十種圖的選擇方法與常見誤用。</description>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/05-choose-diagram-type</guid>
     </item>
   </channel>
 </rss>
