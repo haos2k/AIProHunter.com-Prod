@@ -8,6 +8,27 @@
     <atom:link href="https://aiprohunter.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>Archify 的圖過期了怎麼辦？把來源 commit、差異與更新責任一起交接</title>
+      <link>https://aiprohunter.com/zh/blog/Archify/03-keep-diagram-current</link>
+      <description>用登入 API 改動示範 Archify 架構圖的版本維護：保存來源、比較節點與箭頭、重新查核，讓分享連結不脫離程式現況。</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/03-keep-diagram-current</guid>
+    </item>
+    <item>
+      <title>AnythingLLM 工作區怎麼驗收？用配送、退貨、保固三份文件測試</title>
+      <link>https://aiprohunter.com/zh/blog/AnythingLLM/02-three-document-workspace</link>
+      <description>替小型網店設計三份文件問答測試，分別檢查單篇答案、跨文件比較與文件外拒答，留下可複核的結果表。</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/AnythingLLM/02-three-document-workspace</guid>
+    </item>
+    <item>
+      <title>AnythingLLM PDF 問答：找到保固條款後，怎麼證明答案可引用？</title>
+      <link>https://aiprohunter.com/zh/blog/AnythingLLM/01-find-pdf-evidence</link>
+      <description>用家電公開說明書練習 AnythingLLM 文件問答，建立問題、引用頁與原文的對照表，避免把 AI 回答當保固承諾。</description>
+      <pubDate>Sat, 19 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/AnythingLLM/01-find-pdf-evidence</guid>
+    </item>
+    <item>
       <title>Postiz 用 Cloud 還是自架？先算平台授權與維運成本</title>
       <link>https://aiprohunter.com/zh/blog/Postiz/08-cloud-or-self-host</link>
       <description>比較 Postiz Cloud 和 self-host 的連線、資料、依賴服務及維運責任，提供一週小試跑後的選擇準則。</description>
@@ -125,27 +146,6 @@
       <description>分清 Pipecat 音訊 transport、瀏覽器 client 與 RTVI 訊息協定，用連線、轉錄、播放三個驗收點定位問題。</description>
       <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/05-browser-transport-rtvi</guid>
-    </item>
-    <item>
-      <title>Pipecat 的 Frame、Processor、Pipeline 是什麼？從一句 FAQ 追到播音</title>
-      <link>https://aiprohunter.com/zh/blog/Pipecat/04-frames-and-pipeline</link>
-      <description>用一句小店 FAQ 拆解 Pipecat frame 的資料與控制訊號、processor 職責與 pipeline 順序，建立可排錯的語音路徑圖。</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/04-frames-and-pipeline</guid>
-    </item>
-    <item>
-      <title>Cline 值得用嗎？把模型費、人工審查和返工算進接案毛利</title>
-      <link>https://aiprohunter.com/zh/blog/Cline/10-roi-decision</link>
-      <description>以線上課程頁每月維護為例，教你分開記錄等待與人工工時、模型用量和返工，再用同範圍比較判斷是否省時。</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Cline/10-roi-decision</guid>
-    </item>
-    <item>
-      <title>用 Archify 畫登入流程：圖上每個箭頭都找得到程式碼嗎？</title>
-      <link>https://aiprohunter.com/zh/blog/Archify/02-login-flow-diagram</link>
-      <description>以假想網站的登入成功與失敗路徑，示範如何限定 Archify sequence 圖的範圍、標註來源、驗證箭頭與處理未確認的呼叫。</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/02-login-flow-diagram</guid>
     </item>
   </channel>
 </rss>
