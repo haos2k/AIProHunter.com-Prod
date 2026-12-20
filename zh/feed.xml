@@ -8,6 +8,20 @@
     <atom:link href="https://aiprohunter.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>AnythingLLM Attach 還是 Embed？用展覽圖錄決定全文與檢索</title>
+      <link>https://aiprohunter.com/zh/blog/AnythingLLM/04-attach-vs-embed</link>
+      <description>以公開美術館展覽圖錄為例，說明 AnythingLLM Attach 全文與 Embed RAG 的成本、適用範圍與引用驗收。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/AnythingLLM/04-attach-vs-embed</guid>
+    </item>
+    <item>
+      <title>AnythingLLM 文件留在本機嗎？把模型、向量庫與工作區畫成資料流</title>
+      <link>https://aiprohunter.com/zh/blog/AnythingLLM/03-document-data-flow</link>
+      <description>以設計工作室的公開測試資料，逐段檢查 AnythingLLM Desktop／Docker、embedder、向量庫與 LLM 的資料路徑。</description>
+      <pubDate>Sun, 20 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/AnythingLLM/03-document-data-flow</guid>
+    </item>
+    <item>
       <title>Archify 的圖過期了怎麼辦？把來源 commit、差異與更新責任一起交接</title>
       <link>https://aiprohunter.com/zh/blog/Archify/03-keep-diagram-current</link>
       <description>用登入 API 改動示範 Archify 架構圖的版本維護：保存來源、比較節點與箭頭、重新查核，讓分享連結不脫離程式現況。</description>
@@ -132,20 +146,6 @@
       <description>以三題小店 FAQ 與一題資料不足問題設計 Pipecat Flows，分清 pipeline 與對話節點、宣告式設定與程式式流程的用途。</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/06-flows-for-faq</guid>
-    </item>
-    <item>
-      <title>Pipecat 語音客服上線前，插話、沉默與斷線要怎麼測？</title>
-      <link>https://aiprohunter.com/zh/blog/Pipecat/03-interruption-testing</link>
-      <description>以小店 FAQ bot 設計 Pipecat 的插話、空轉錄、沉默與斷線測試，記錄預期、實際與恢復方式，而非只說對話自然。</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/03-interruption-testing</guid>
-    </item>
-    <item>
-      <title>Pipecat 的 Transport 與 RTVI：瀏覽器聽得到，不代表前後端狀態對齊</title>
-      <link>https://aiprohunter.com/zh/blog/Pipecat/05-browser-transport-rtvi</link>
-      <description>分清 Pipecat 音訊 transport、瀏覽器 client 與 RTVI 訊息協定，用連線、轉錄、播放三個驗收點定位問題。</description>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/05-browser-transport-rtvi</guid>
     </item>
   </channel>
 </rss>
