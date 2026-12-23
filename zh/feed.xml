@@ -8,6 +8,20 @@
     <atom:link href="https://aiprohunter.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>AnythingLLM 明明有文件卻答不出？用遷移指南排查 RAG 漏答</title>
+      <link>https://aiprohunter.com/zh/blog/AnythingLLM/06-fix-rag-misses</link>
+      <description>以開源套件遷移指南示範 AnythingLLM RAG 排錯順序：原文、解析、工作區、問題用詞、similarity 與釘選。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/AnythingLLM/06-fix-rag-misses</guid>
+    </item>
+    <item>
+      <title>AnythingLLM Query、Chat、Agent 有什麼差別？用桌遊規則測拒答</title>
+      <link>https://aiprohunter.com/zh/blog/AnythingLLM/05-chat-modes</link>
+      <description>以桌遊賽事規則測試 AnythingLLM 三種聊天模式的邊界，區分文件答案、一般建議與工具動作。</description>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/AnythingLLM/05-chat-modes</guid>
+    </item>
+    <item>
       <title>AnythingLLM Attach 還是 Embed？用展覽圖錄決定全文與檢索</title>
       <link>https://aiprohunter.com/zh/blog/AnythingLLM/04-attach-vs-embed</link>
       <description>以公開美術館展覽圖錄為例，說明 AnythingLLM Attach 全文與 Embed RAG 的成本、適用範圍與引用驗收。</description>
@@ -132,20 +146,6 @@
       <description>從已驗收的小店 FAQ 原型，判斷 Pipecat 本機開發、正式託管、自架與 Cloud 的責任差異，列出模型、音訊、傳輸和人工成本。</description>
       <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/08-deployment-cost-decision</guid>
-    </item>
-    <item>
-      <title>Pipecat 語音 Agent 怎麼驗收？Evals、逐段指標與人工聽測一起看</title>
-      <link>https://aiprohunter.com/zh/blog/Pipecat/07-evals-and-observability</link>
-      <description>把小店 FAQ、拒答與插話變成 Pipecat Evals 情境，分清文字測試、真實音訊路徑、延遲指標和人工聽測各自能證明什麼。</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/07-evals-and-observability</guid>
-    </item>
-    <item>
-      <title>Pipecat Flows 怎麼設計 FAQ？把已知答案、追問與轉人工分成節點</title>
-      <link>https://aiprohunter.com/zh/blog/Pipecat/06-flows-for-faq</link>
-      <description>以三題小店 FAQ 與一題資料不足問題設計 Pipecat Flows，分清 pipeline 與對話節點、宣告式設定與程式式流程的用途。</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/06-flows-for-faq</guid>
     </item>
   </channel>
 </rss>
