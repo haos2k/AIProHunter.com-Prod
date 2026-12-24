@@ -8,6 +8,27 @@
     <atom:link href="https://aiprohunter.com/zh/feed.xml" rel="self" type="application/rss+xml"/>
     <atom:link rel="hub" href="https://pubsubhubbub.appspot.com/"/>
     <item>
+      <title>AnythingLLM Scheduled Jobs：替接案活動企劃做每週商機摘要，值得嗎？</title>
+      <link>https://aiprohunter.com/zh/blog/AnythingLLM/09-scheduled-jobs</link>
+      <description>以公開展會公告為例，規劃 AnythingLLM 單使用者排程、唯讀工具、人工核對與時間成本，不把自動摘要當成交保證。</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/AnythingLLM/09-scheduled-jobs</guid>
+    </item>
+    <item>
+      <title>AnythingLLM Model Router 能省模型費嗎？用跨境客服 FAQ 算總成本</title>
+      <link>https://aiprohunter.com/zh/blog/AnythingLLM/08-model-router-cost</link>
+      <description>替跨境軟體團隊設計雙語 FAQ 的模型路由試算，分開計算便宜模型、分類呼叫、人工覆核與錯誤成本。</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/AnythingLLM/08-model-router-cost</guid>
+    </item>
+    <item>
+      <title>AnythingLLM Agent 與 MCP 怎麼用？替品牌做可交付的競品研究</title>
+      <link>https://aiprohunter.com/zh/blog/AnythingLLM/07-agent-mcp-tools</link>
+      <description>以接案行銷顧問的公開競品研究為例，規劃 AnythingLLM Agent 的唯讀工具、來源核對與人工交付邊界。</description>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 GMT</pubDate>
+      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/AnythingLLM/07-agent-mcp-tools</guid>
+    </item>
+    <item>
       <title>AnythingLLM 明明有文件卻答不出？用遷移指南排查 RAG 漏答</title>
       <link>https://aiprohunter.com/zh/blog/AnythingLLM/06-fix-rag-misses</link>
       <description>以開源套件遷移指南示範 AnythingLLM RAG 排錯順序：原文、解析、工作區、問題用詞、similarity 與釘選。</description>
@@ -125,27 +146,6 @@
       <description>用公開市集攤位頁實測 Firecrawl JSON schema，展示成功取得資料與空陣列的失敗案例，並建立 CSV 複核流程。</description>
       <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
       <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Firecrawl/05-json-extraction</guid>
-    </item>
-    <item>
-      <title>Firecrawl Search 實戰：替公共自行車研究找到原始資料入口</title>
-      <link>https://aiprohunter.com/zh/blog/Firecrawl/04-search-find-sources</link>
-      <description>從未知網址開始，用 Firecrawl Search 找公共自行車資料候選頁，再用官方發布單位與更新日期篩選來源。</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Firecrawl/04-search-find-sources</guid>
-    </item>
-    <item>
-      <title>Archify finalize 檢查了什麼？圖能開啟，仍不代表內容正確</title>
-      <link>https://aiprohunter.com/zh/blog/Archify/06-finalize-and-verify</link>
-      <description>理解 Archify 的 typed JSON、validate、deliver、check 與 browser-check，並用一張圖的兩份驗收清單分開處理版面和事實。</description>
-      <pubDate>Wed, 16 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Archify/06-finalize-and-verify</guid>
-    </item>
-    <item>
-      <title>Pipecat 值得部署嗎？本機、Cloud、自架與每通語音成本怎麼選</title>
-      <link>https://aiprohunter.com/zh/blog/Pipecat/08-deployment-cost-decision</link>
-      <description>從已驗收的小店 FAQ 原型，判斷 Pipecat 本機開發、正式託管、自架與 Cloud 的責任差異，列出模型、音訊、傳輸和人工成本。</description>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 GMT</pubDate>
-      <guid isPermaLink="true">https://aiprohunter.com/zh/blog/Pipecat/08-deployment-cost-decision</guid>
     </item>
   </channel>
 </rss>
